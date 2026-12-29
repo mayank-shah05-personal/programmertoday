@@ -1,4 +1,6 @@
 ---
+import { url } from '../utils/navigation';
+
 interface Props {
   currentCategory: string;
   currentSlug?: string;
@@ -28,7 +30,7 @@ const { currentCategory, currentSlug, items, trackTitle } = Astro.props;
       const isActive = currentSlug === item.slug;
       return (
         <a
-          href={`/${item.category}/${item.slug}`}
+          href={url(`/${item.category}/${item.slug}`)}
           class={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all ${
             isActive
               ? 'bg-blue-600 text-white font-semibold shadow-sm'

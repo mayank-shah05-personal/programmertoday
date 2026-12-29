@@ -1,3 +1,11 @@
+export const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+
+export function url(path: string = '') {
+  if (!path || path === '/') return base || '/';
+  const cleanPath = path.startsWith('/') ? path : `/${path}`;
+  return `${base}${cleanPath}`;
+}
+
 export interface Track {
   id: string;
   title: string;

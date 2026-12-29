@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { TRACKS } from '../utils/navigation';
+import { TRACKS, url } from '../utils/navigation';
 import { getCollection } from 'astro:content';
 
 const allTutorials = await getCollection('tutorials');
@@ -28,13 +28,13 @@ const recentTutorials = allTutorials
       <!-- Quick Action Buttons -->
       <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
         <a
-          href="/java-tutorials"
+          href={url('/java-tutorials')}
           class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-md transition-all hover:scale-105"
         >
           Explore Java Track &rarr;
         </a>
         <a
-          href="/springboot"
+          href={url('/springboot')}
           class="px-6 py-3 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold text-sm border border-slate-200 dark:border-slate-700 shadow-sm transition-all"
         >
           Spring Boot & Microservices
@@ -59,7 +59,7 @@ const recentTutorials = allTutorials
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {TRACKS.map(track => (
         <a
-          href={`/${track.categorySlugs[0]}`}
+          href={url(`/${track.categorySlugs[0]}`)}
           class="group relative p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/80 dark:hover:border-blue-500/80 shadow-sm hover:shadow-xl transition-all duration-200 flex flex-col justify-between"
         >
           <div>
@@ -104,7 +104,7 @@ const recentTutorials = allTutorials
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
       {recentTutorials.map(tutorial => (
         <a
-          href={`/${tutorial.data.category}/${tutorial.data.slug}`}
+          href={url(`/${tutorial.data.category}/${tutorial.data.slug}`)}
           class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500 transition-all flex flex-col justify-between group"
         >
           <div>

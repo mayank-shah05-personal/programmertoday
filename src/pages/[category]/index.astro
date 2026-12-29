@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Sidebar from '../../components/Sidebar.astro';
-import { TRACKS } from '../../utils/navigation';
+import { TRACKS, url } from '../../utils/navigation';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -99,7 +99,7 @@ const sidebarItems = allCategoryTutorials.map(t => ({
           <div class="grid grid-cols-1 gap-4">
             {tutorials.map(tut => (
               <a
-                href={`/${tut.data.category}/${tut.data.slug}`}
+                href={url(`/${tut.data.category}/${tut.data.slug}`)}
                 class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500 transition-all flex items-center justify-between group"
               >
                 <div>

@@ -1,5 +1,5 @@
 ---
-import { TOP_NAV_LINKS } from '../utils/navigation';
+import { TOP_NAV_LINKS, url } from '../utils/navigation';
 const currentPath = Astro.url.pathname;
 ---
 
@@ -17,7 +17,7 @@ const currentPath = Astro.url.pathname;
         </svg>
       </button>
 
-      <a href="/" class="flex items-center gap-2.5 group">
+      <a href={url('/')} class="flex items-center gap-2.5 group">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
           &lt;/&gt;
         </div>
@@ -33,10 +33,11 @@ const currentPath = Astro.url.pathname;
     <!-- Desktop Navigation Links -->
     <nav class="hidden lg:flex items-center gap-1 xl:gap-2">
       {TOP_NAV_LINKS.map(link => {
-        const isActive = currentPath === link.href || (link.href !== '/' && currentPath.startsWith(link.href));
+        const linkUrl = url(link.href);
+        const isActive = currentPath === linkUrl || (link.href !== '/' && currentPath.startsWith(linkUrl));
         return (
           <a
-            href={link.href}
+            href={linkUrl}
             class={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
               isActive 
                 ? 'bg-blue-50 text-blue-600 dark:bg-blue-950/50 dark:text-blue-400 font-semibold' 
@@ -86,7 +87,7 @@ const currentPath = Astro.url.pathname;
   <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-2 pb-4 space-y-1">
     {TOP_NAV_LINKS.map(link => (
       <a
-        href={link.href}
+        href={url(link.href)}
         class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
       >
         {link.title}

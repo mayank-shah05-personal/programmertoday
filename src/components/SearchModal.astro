@@ -1,6 +1,12 @@
+---
+import { url } from '../utils/navigation';
+const baseUrl = url('/');
+---
+
 <div 
   id="search-modal" 
   class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4 overflow-y-auto"
+  data-base={baseUrl}
 >
   <div class="relative w-full max-w-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden animate-in fade-in duration-150">
     <!-- Search Input Bar -->
@@ -43,6 +49,7 @@
   let isDataLoaded = false;
 
   const modal = document.getElementById('search-modal');
+  const basePrefix = modal?.getAttribute('data-base')?.replace(/\/$/, '') || '';
   const searchInput = document.getElementById('search-input') as HTMLInputElement;
   const searchResults = document.getElementById('search-results');
   const searchBtn = document.getElementById('search-btn');
@@ -51,7 +58,8 @@
   async function loadSearchData() {
     if (isDataLoaded) return;
     try {
-      const res = await fetch('/search.json');
+      const searchEndpoint = `${basePrefix}/search.json`;
+      const res = await fetch(searchEndpoint);
       searchData = await res.json();
       isDataLoaded = true;
     } catch (e) {
@@ -102,7 +110,7 @@
     }
 
     searchResults.innerHTML = results.map(item => `
-      <a href="/${item.category}/${item.slug}" class="block p-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group">
+      <a href="${basePrefix}/${item.category}/${item.slug}" class="block p-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group">
         <div class="flex items-center justify-between gap-2">
           <span class="font-semibold text-sm text-slate-900 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400">
             ${item.title}

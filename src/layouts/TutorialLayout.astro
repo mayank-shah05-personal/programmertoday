@@ -2,6 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import TableOfContents from '../components/TableOfContents.astro';
+import { url } from '../utils/navigation';
 
 interface Props {
   title: string;
@@ -52,9 +53,9 @@ const nextItem = currentIndex >= 0 && currentIndex < sidebarItems.length - 1 ? s
       <article class="flex-1 py-8 max-w-4xl min-w-0">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-xs font-medium text-slate-500 mb-4">
-          <a href="/" class="hover:text-blue-600">Home</a>
+          <a href={url('/')} class="hover:text-blue-600">Home</a>
           <span>/</span>
-          <a href={`/${category}`} class="hover:text-blue-600">{categoryName || category}</a>
+          <a href={url(`/${category}`)} class="hover:text-blue-600">{categoryName || category}</a>
           <span>/</span>
           <span class="text-slate-800 dark:text-slate-200 truncate">{title}</span>
         </nav>
@@ -100,7 +101,7 @@ const nextItem = currentIndex >= 0 && currentIndex < sidebarItems.length - 1 ? s
         <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4">
           {prevItem ? (
             <a
-              href={`/${prevItem.category}/${prevItem.slug}`}
+              href={url(`/${prevItem.category}/${prevItem.slug}`)}
               class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col"
             >
               <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
@@ -114,7 +115,7 @@ const nextItem = currentIndex >= 0 && currentIndex < sidebarItems.length - 1 ? s
 
           {nextItem ? (
             <a
-              href={`/${nextItem.category}/${nextItem.slug}`}
+              href={url(`/${nextItem.category}/${nextItem.slug}`)}
               class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col text-right sm:items-end"
             >
               <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">

@@ -4,8 +4,8 @@ import tailwind from '@astrojs/tailwind';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://programmertoday.com',
-  base: '/',
+  site: 'https://mayank-shah05-personal.github.io',
+  base: '/programmertoday',
   integrations: [tailwind()],
   markdown: {
     shikiConfig: {
