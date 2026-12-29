@@ -1,0 +1,72 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SearchModal from '../components/SearchModal.astro';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogImage?: string;
+}
+
+const {
+  title = 'ProgrammerToday - Free Technical Tutorials & Interview Guides',
+  description = 'Simple explanations of technical topics, interview questions, and practical code examples for Java, Spring Boot, REST APIs, Microservices, Hibernate, Angular, React, Kafka, Docker & more.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    
+    <!-- Open Graph / Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="min-h-screen flex flex-col font-['Plus_Jakarta_Sans',sans-serif]">
+    <Header />
+    
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <Footer />
+    <SearchModal />
+
+    <!-- Code Block Copy Script -->
+    <script>
+      document.querySelectorAll('pre').forEach(pre => {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'relative group';
+        pre.parentNode?.insertBefore(wrapper, pre);
+        wrapper.appendChild(pre);
+
+        const btn = document.createElement('button');
+        btn.className = 'absolute top-3 right-3 px-2.5 py-1 text-xs rounded-lg bg-slate-800/80 text-slate-300 opacity-0 group-hover:opacity-100 transition-opacity border border-slate-700 hover:bg-slate-700';
+        btn.innerText = 'Copy';
+        
+        btn.addEventListener('click', async () => {
+          const code = pre.querySelector('code')?.innerText || pre.innerText;
+          await navigator.clipboard.writeText(code);
+          btn.innerText = 'Copied!';
+          setTimeout(() => btn.innerText = 'Copy', 2000);
+        });
+
+        wrapper.appendChild(btn);
+      });
+    </script>
+  </body>
+</html>

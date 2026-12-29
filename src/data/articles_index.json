@@ -1,0 +1,1401 @@
+[
+  {
+    "id": "57",
+    "title": "Angular Installation steps and create First angular app",
+    "slug": "angular-installation-steps-and-create-first-angular-app",
+    "date": "2019-02-22 04:05:00",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [
+      "angular",
+      "installation steps"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "638",
+    "title": "Java - ArrayList",
+    "slug": "java-arraylist",
+    "date": "2019-12-12 03:38:49",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "ArrayList in java",
+      "Java ArrayList",
+      "Java Collection"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "776",
+    "title": "Angular decorators",
+    "slug": "angular-decorators",
+    "date": "2019-02-22 03:05:00",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [
+      "angular",
+      "Angular decorators",
+      "how to create a custom decorator",
+      "custom decorator",
+      "types of decorator"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "273",
+    "title": "Angular app Files and its explanation / Files Explanation",
+    "slug": "angular-app-files-and-its-explanation-files-explanation",
+    "date": "2019-11-21 04:05:27",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "314",
+    "title": "How to add bootstrap and other js in angular application",
+    "slug": "how-to-add-bootstrap-css-to-angular-app",
+    "date": "2019-11-26 09:32:18",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "318",
+    "title": "How to create a component in angular",
+    "slug": "how-to-create-a-component-in-angular",
+    "date": "2019-11-26 09:38:16",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "321",
+    "title": "How to create a form in angular",
+    "slug": "how-to-create-a-form-in-angular",
+    "date": "2019-11-26 09:40:04",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "324",
+    "title": "Angular - Routing",
+    "slug": "what-is-angular-routing",
+    "date": "2019-02-22 09:41:00",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "327",
+    "title": "Angular : How to make REST API Calls ?",
+    "slug": "angular-rest-api-calls",
+    "date": "2020-02-22 09:09:00",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "661",
+    "title": "Java - HashSet Class",
+    "slug": "java-hashset-class",
+    "date": "2019-12-13 17:12:57",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java Collection",
+      "Java - HashSet Class",
+      "Hierarchy of HashSet class",
+      "HashSet Constructors",
+      "Internal working of a HashSet",
+      "Convert HashSet to ArrayList using java 8 Stream Apis",
+      "When to use HashSet ?",
+      "Difference between HashSet and TreeSet"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "783",
+    "title": "Angular - RxJS Operators",
+    "slug": "angular-rxjs-operators",
+    "date": "2020-01-19 13:23:00",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "489",
+    "title": "Apache Kafka Architecture and Components",
+    "slug": "apache-kafka-architecture-and-components",
+    "date": "2019-12-09 17:03:27",
+    "category": "kafka",
+    "category_name": "Kafka",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "492",
+    "title": "Apache Kafka Installation - CLI",
+    "slug": "apache-kafka-installation-cli",
+    "date": "2019-12-09 17:08:18",
+    "category": "kafka",
+    "category_name": "Kafka",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "498",
+    "title": "Apache Kafka - Example of Producer Consumer Code with Java",
+    "slug": "apache-kafka-example-of-producer-consumer-code-with-java",
+    "date": "2019-12-09 18:09:28",
+    "category": "kafka",
+    "category_name": "Kafka",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "505",
+    "title": "Docker Architecture",
+    "slug": "docker-architecture",
+    "date": "2019-12-10 02:50:20",
+    "category": "docker",
+    "category_name": "Docker",
+    "tags": [
+      "Docker",
+      "docker architecture"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "508",
+    "title": "Docker Installation on Windows & Linux",
+    "slug": "docker-installation-on-windows-linux",
+    "date": "2019-12-10 02:53:13",
+    "category": "docker",
+    "category_name": "Docker",
+    "tags": [
+      "Docker",
+      "Docker Installation"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "511",
+    "title": "Docker Java application example",
+    "slug": "docker-java-application-example",
+    "date": "2019-12-10 02:59:49",
+    "category": "docker",
+    "category_name": "Docker",
+    "tags": [
+      "Docker",
+      "Docker java application example"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "514",
+    "title": "Docker - docker Commands",
+    "slug": "docker-docker-commands",
+    "date": "2019-12-10 03:06:08",
+    "category": "docker",
+    "category_name": "Docker",
+    "tags": [
+      "Docker",
+      "Docker commands"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "518",
+    "title": "Git Merge Vs Rebase",
+    "slug": "git-merge-vs-rebase",
+    "date": "2019-07-06 03:18:00",
+    "category": "git",
+    "category_name": "Git",
+    "tags": [
+      "Git",
+      "Git Repository",
+      "Git merge",
+      "Git Rebase",
+      "Git merge vs rebase"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "521",
+    "title": "Maven Build Tool - Guide",
+    "slug": "maven-build-tool-guide",
+    "date": "2019-05-10 03:23:00",
+    "category": "maven-gradle",
+    "category_name": "Maven-Gradle",
+    "tags": [
+      "Maven",
+      "Maven Build Tool Guide",
+      "Maven POM",
+      "Learn maven in 5 minutes"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "525",
+    "title": "Gradle Build Tool - Guide",
+    "slug": "gradle-build-tools-guide",
+    "date": "2019-05-10 03:27:00",
+    "category": "maven-gradle",
+    "category_name": "Maven-Gradle",
+    "tags": [
+      "Gradle",
+      "Gradle Build Tool",
+      "Learn Gradle for beginners"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "587",
+    "title": "Idempotency - REST Http methods",
+    "slug": "idempotency-rest-http-methods",
+    "date": "2019-12-11 15:55:27",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "REST webservices",
+      "Rest idempotency",
+      "Rest idempotent methods"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "591",
+    "title": "RESTful HTTP Status Codes",
+    "slug": "restful-http-status-codes",
+    "date": "2019-12-11 15:59:36",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "REST",
+      "REST HTTP STATUS CODES",
+      "REST HTTP CODE STANDARDS"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "594",
+    "title": "REST Jersey Hello World REST API Example",
+    "slug": "rest-jersey-hello-world-rest-api-example",
+    "date": "2019-12-11 16:04:40",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "REST",
+      "REST Jersey example",
+      "REST jersey Hello World REST API Example"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "598",
+    "title": "REST Jackson API Hello World REST API Example",
+    "slug": "rest-jackson-api-hello-world-rest-api-example",
+    "date": "2019-12-11 16:07:54",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "REST",
+      "REST Jackson API hello world example",
+      "REST jackson api"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "606",
+    "title": "Spring DI - Dependency Injection in spring",
+    "slug": "spring-di-dependency-injection-in-spring",
+    "date": "2019-12-11 18:41:20",
+    "category": "spring",
+    "category_name": "Spring",
+    "tags": [
+      "Spring",
+      "Spring Dependency Injection",
+      "By Constructor",
+      "By Setter method",
+      "Difference between constructor and setter injection"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "610",
+    "title": "Spring AOP - Aspect Oriented Programming",
+    "slug": "spring-aop-aspect-oriented-programming",
+    "date": "2019-12-11 18:44:28",
+    "category": "spring",
+    "category_name": "Spring",
+    "tags": [
+      "Spring",
+      "Spring AOP",
+      "Aspect Oriented Programming",
+      "Aspect",
+      "Advice"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "613",
+    "title": "Spring - Transaction Management in Spring",
+    "slug": "spring-transaction-management-in-spring",
+    "date": "2019-12-11 18:46:47",
+    "category": "spring",
+    "category_name": "Spring",
+    "tags": [
+      "Spring Transaction Management",
+      "Spring",
+      "Spring ACID properties"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "616",
+    "title": "Spring Boot Annotations",
+    "slug": "spring-boot-annotations",
+    "date": "2019-12-11 18:51:46",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Springboot annotations",
+      "@SpringBootApplication",
+      "@EnableAutoConfiguration",
+      "@Configuration",
+      "@ComponentScan",
+      "@AutoConfigureBefore",
+      "@AutoConfigureAfter",
+      "@AutoConfigureOrder",
+      "Condition annotations"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "619",
+    "title": "Spring boot rest api example - hello world",
+    "slug": "spring-boot-rest-api-example-hello-world",
+    "date": "2019-12-11 18:55:57",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Springboot",
+      "springboot rest api hello world example",
+      "spring boot initializr"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "622",
+    "title": "Spring boot actuator and its endpoints",
+    "slug": "spring-boot-actuator-and-its-endpoints",
+    "date": "2019-12-11 19:00:47",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Spring boot actuator",
+      "Exposing Actuator Endpoints",
+      "Enabling and Disabling Actuator Endpoints",
+      "Springboot"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "625",
+    "title": "Spring Boot microservices",
+    "slug": "spring-boot-microservices",
+    "date": "2019-12-11 19:05:15",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "spring boot microservices",
+      "monolithic",
+      "microservices architecture",
+      "challenges of monolithic arthictecure",
+      "Springboot"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "629",
+    "title": "Difference between @Controller and @RestController annotation",
+    "slug": "difference-between-controller-and-restcontroller-annotation",
+    "date": "2019-12-11 19:12:16",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Springboot",
+      "Difference between @Controller and @RestController annotation",
+      "@Controller + @ResponseBody in spring"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "632",
+    "title": "Java Collection Framework",
+    "slug": "java-collection-framework",
+    "date": "2019-12-12 03:08:39",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java Collection",
+      "Java Collection Interface",
+      "Java Collection methods"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "645",
+    "title": "Java - ArrayList Internal Implementation",
+    "slug": "java-arraylist-internal-implementation",
+    "date": "2019-12-12 17:52:25",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java - ArrayList Internal Implementation"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "648",
+    "title": "Java - HashMap Class",
+    "slug": "java-hashmap-class",
+    "date": "2019-12-12 17:55:49",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java - HashMap Class",
+      "Java Hashmap",
+      "Hashmap in java",
+      "contructors in hashmap",
+      "methods in hashmap"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "651",
+    "title": "Java - HashMap Internal implementation",
+    "slug": "java-hashmap-internal-implementation",
+    "date": "2019-12-12 18:03:36",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java - HashMap Internal implementation",
+      "How hashmap works",
+      "what do you mean by hashing ?",
+      "Buckets in hashmap",
+      "entry class in hashmap",
+      "How HashMap.put() method works internally",
+      "Improvements in HashMap in Java 8"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "654",
+    "title": "Linkedlist",
+    "slug": "linkedlist",
+    "date": "2019-01-19 06:08:00",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "657",
+    "title": "Linkedlist - Internal implementation",
+    "slug": "linkedlist-internal-implementation",
+    "date": "2019-12-12 18:12:53",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "668",
+    "title": "Java - ConcurrentHashMap Class",
+    "slug": "java-concurrenthashmap-class",
+    "date": "2019-12-13 17:26:58",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java ConcurrentHashMap Class",
+      "putIfAbsent(K key",
+      "V value)",
+      "When to use ConcurrentHashMap in Java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "671",
+    "title": "Java - Collections Class",
+    "slug": "java-collections-class",
+    "date": "2019-12-13 17:31:03",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java Collections Class"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "674",
+    "title": "Stack in Java",
+    "slug": "stack-in-java",
+    "date": "2019-12-13 17:44:29",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Stack in Java",
+      "Create and add elements to a stack"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "677",
+    "title": "Queue Data Structure",
+    "slug": "queue-data-structure",
+    "date": "2019-12-13 17:52:16",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Queue Data Structure",
+      "Step by step insertion and deletion in a queue"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "680",
+    "title": "Priority Queue Data Structure",
+    "slug": "priority-queue-data-structure",
+    "date": "2019-12-13 17:58:12",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Priority Queue Data Structure"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "683",
+    "title": "Java - Exception Handling",
+    "slug": "java-exception-handling",
+    "date": "2019-12-13 18:33:32",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java Exception Handling"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "688",
+    "title": "Java - Custom Exceptions in java",
+    "slug": "java-custom-exceptions-in-java",
+    "date": "2019-12-13 18:57:06",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Custom Exceptions in java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "694",
+    "title": "Java collection Sorting Interfaces",
+    "slug": "java-collection-sorting-interfaces",
+    "date": "2019-12-14 07:20:12",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java collection Sorting Interfaces"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "696",
+    "title": "Java Threads | Multithreading in java",
+    "slug": "java-threads-multithreading-in-java",
+    "date": "2019-12-14 07:26:19",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Java Threads Multithreading in java",
+      "Life cycle of a Thread",
+      "Can we start a thread twice ??"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "703",
+    "title": "Throw keyword in java with Example",
+    "slug": "throw-keyword-in-java-with-example",
+    "date": "2019-12-14 07:36:23",
+    "category": "java-exceptions",
+    "category_name": "java-exceptions",
+    "tags": [
+      "Throw keyword in java with Example"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "707",
+    "title": "Throws keyword in java with Example",
+    "slug": "throws-keyword-in-java-with-example",
+    "date": "2019-12-14 07:41:42",
+    "category": "java-exceptions",
+    "category_name": "java-exceptions",
+    "tags": [
+      "Throws keyword in java with Example",
+      "Check exception propagation using throws keyword",
+      "Why do we need throws ?"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "710",
+    "title": "Throw vs Throws in Java",
+    "slug": "throw-vs-throws-in-java",
+    "date": "2019-12-14 07:43:53",
+    "category": "java-exceptions",
+    "category_name": "java-exceptions",
+    "tags": [
+      "Throw vs Throws in Java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "713",
+    "title": "final vs finally vs finalize",
+    "slug": "final-vs-finally-vs-finalize",
+    "date": "2019-12-14 07:50:30",
+    "category": "java-exceptions",
+    "category_name": "java-exceptions",
+    "tags": [
+      "Difference between final finally finalize keywords",
+      "final vs finally vs finalize"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "720",
+    "title": "Java 8 Overview",
+    "slug": "java-8-overview",
+    "date": "2019-12-14 07:55:56",
+    "category": "java-java8",
+    "category_name": "java-java8",
+    "tags": [
+      "java 8"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "722",
+    "title": "Java 8 - Functional Programming",
+    "slug": "java-8-functional-programming",
+    "date": "2019-02-06 07:57:00",
+    "category": "java-java8",
+    "category_name": "java-java8",
+    "tags": [
+      "Java 8 Functional Programming"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "724",
+    "title": "Java 8 - Lambdas",
+    "slug": "java-8-lambdas",
+    "date": "2019-02-06 07:58:00",
+    "category": "java-java8",
+    "category_name": "java-java8",
+    "tags": [
+      "Java 8 Lambdas"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "726",
+    "title": "Java 8 - Stream Api",
+    "slug": "java-8-stream-api",
+    "date": "2019-12-14 07:58:56",
+    "category": "java-java8",
+    "category_name": "java-java8",
+    "tags": [
+      "java 8",
+      "Java 8 Stream Api"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "728",
+    "title": "Java 8 - Optional",
+    "slug": "java-8-optional",
+    "date": "2019-02-06 08:00:00",
+    "category": "java-java8",
+    "category_name": "java-java8",
+    "tags": [
+      "java 8",
+      "Java 8 Optional"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "730",
+    "title": "Java 8 - Date Api",
+    "slug": "java-8-date-api",
+    "date": "2019-12-14 08:01:10",
+    "category": "java-java8",
+    "category_name": "java-java8",
+    "tags": [
+      "java 8",
+      "Java 8 Date Api"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "740",
+    "title": "Object Oriented Programming Java",
+    "slug": "object-oriented-programming-java",
+    "date": "2019-12-16 09:19:03",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "java",
+      "Object Oriented Programming Java",
+      "OOPs features"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "746",
+    "title": "Static in Java",
+    "slug": "static-in-java",
+    "date": "2019-12-16 09:25:52",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Static in Java",
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "751",
+    "title": "Final Keyword in Java",
+    "slug": "final-keyword-in-java",
+    "date": "2019-12-16 09:30:23",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Final Keyword in Java",
+      "Final",
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "755",
+    "title": "Immutable Class Concept in java",
+    "slug": "immutable-class-concept-in-java",
+    "date": "2019-12-16 09:33:13",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Immutable Class Concept in java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "757",
+    "title": "Strings in Java",
+    "slug": "strings-in-java",
+    "date": "2019-12-16 09:34:47",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Strings in Java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "759",
+    "title": "Singleton Design Pattern | Implementation",
+    "slug": "singleton-design-pattern-implementation",
+    "date": "2019-02-07 01:36:00",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Singleton Design Pattern Implementation",
+      "How is Singleton Class different from Normal Class?",
+      "Advantages of Singleton",
+      "Different levels of making a class Singleton"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "761",
+    "title": "Java Virtual Machine",
+    "slug": "java-virtual-machine",
+    "date": "2019-12-16 09:38:47",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Java Virtual Machine",
+      "JVM Architecture",
+      "How JVM works ?",
+      "Difference between JDK",
+      "JRE &amp; JVM"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "763",
+    "title": "Garbage collection in Java",
+    "slug": "garbage-collection-in-java",
+    "date": "2019-12-16 09:40:12",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Garbage collection in Java",
+      "When does java perform garbage collection?",
+      "How to request JVM for garbage collection"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "765",
+    "title": "Difference between Abstract Class and Interface in Java",
+    "slug": "difference-between-abstract-class-and-interface-in-java",
+    "date": "2019-12-15 10:41:00",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "Difference between Abstract Class and Interface in Java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "813",
+    "title": "Angular - RxJS Classes and functions",
+    "slug": "angular-rxjs-library-classes",
+    "date": "2020-01-19 16:24:15",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [
+      "angular",
+      "rxjs"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "833",
+    "title": "@angular/core APIs",
+    "slug": "angular-core-apis",
+    "date": "2020-01-20 01:30:00",
+    "category": "angular",
+    "category_name": "Angular",
+    "tags": [
+      "angular core"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "855",
+    "title": "Spring Boot - Spring data JPA",
+    "slug": "spring-boot-spring-data-jpa",
+    "date": "2020-01-26 18:49:05",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Springboot",
+      "spring data jpa",
+      "spring boot with h2 database"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "875",
+    "title": "Spring Boot - Elastic Search with Spring Data JPA",
+    "slug": "spring-boot-elastic-search-with-spring-data-jpa",
+    "date": "2020-01-27 18:36:48",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "spring boot",
+      "spring boot data jpa",
+      "springboot elastic search",
+      "elastic search indexes"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "888",
+    "title": "Spring Boot - with H2 in memory database",
+    "slug": "spring-boot-with-h2-in-memory-database",
+    "date": "2020-01-27 19:52:42",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "spring boot",
+      "spring boot with h2 database",
+      "spring data jpa"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "909",
+    "title": "Bubble Sort",
+    "slug": "bubble-sort-ds",
+    "date": "2020-05-16 04:34:00",
+    "category": "datastructures",
+    "category_name": "DataStructures",
+    "tags": [
+      "Data Structures",
+      "Bubble Sort"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "914",
+    "title": "Merge Sort",
+    "slug": "merge-sort-ds",
+    "date": "2020-05-17 22:45:00",
+    "category": "datastructures",
+    "category_name": "DataStructures",
+    "tags": [
+      "Data Structures",
+      "Merge sort"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "946",
+    "title": "Hibernate Entity",
+    "slug": "hibernate-entity",
+    "date": "2020-02-10 06:18:38",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "programmertoday Hibernate",
+      "Hibernate entity"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "953",
+    "title": "How to convert String to Date in Java",
+    "slug": "how-to-convert-string-to-date-in-java",
+    "date": "2020-02-04 01:04:00",
+    "category": "java-core",
+    "category_name": "java-core",
+    "tags": [
+      "java simpledateformat",
+      "java string to date"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1021",
+    "title": "Hibernate Entity Mappings",
+    "slug": "hibernate-entity-mappings",
+    "date": "2020-02-13 06:48:00",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate entity mappings",
+      "Hibernate entity",
+      "one-to-one mapping",
+      "one-to-many mapping",
+      "many-to-one mapping",
+      "many-to-many mapping"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1027",
+    "title": "Spring 5 + Hibernate 5 integration Only annotations without xml configuration",
+    "slug": "spring-5-hibernate-5-integration-using-only-annotations-without-xml-configuration",
+    "date": "2020-02-13 00:06:58",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Spring 5 + Hibernate 5 + Only annotations without xml configuration",
+      "Spring + Hibernate",
+      "Hibernate app",
+      "Hibernate Entities",
+      "Hibernate with annotations",
+      "spring + Hibernate + mysql",
+      "Spring Hibernate Integration"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1029",
+    "title": "Hibernate Cascading Levels",
+    "slug": "hibernate-cascading-levels",
+    "date": "2020-02-13 00:10:19",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Cascading Levels",
+      "Hibernate entity"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1031",
+    "title": "Hibernate Cache Levels",
+    "slug": "hibernate-cache-levels",
+    "date": "2020-02-15 00:13:54",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Cache Levels",
+      "Hibernate Cache",
+      "Hibernate Second Level cache"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1038",
+    "title": "Hibernate Query Language | HQL examples",
+    "slug": "hibernate-query-language",
+    "date": "2020-02-15 13:24:31",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Query Language",
+      "HQL"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1040",
+    "title": "Hibernate Criteria Query",
+    "slug": "hibernate-criteria-query",
+    "date": "2020-02-13 01:25:36",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Criteria Query",
+      "HQL"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1042",
+    "title": "Hibernate Named Query",
+    "slug": "hibernate-native-query",
+    "date": "2020-02-16 13:26:48",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Native Query",
+      "HQL"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1044",
+    "title": "Hibernate Interceptors with Example",
+    "slug": "hibernate-interceptors-with-example",
+    "date": "2020-02-18 01:27:38",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Interceptors",
+      "Custom hibernate interceptor",
+      "hibernate interceptor example",
+      "Latest hibernate interceptor example"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1174",
+    "title": "Why don't browsers support PUT and DELETE requests ?",
+    "slug": "why-dont-browsers-support-put-and-delete-requests",
+    "date": "2020-02-27 01:00:00",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "Browsers do support PUT and DELETE"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1131",
+    "title": "Hibernate Native Query with example",
+    "slug": "hibernate-native-query-with-example",
+    "date": "2020-02-18 10:16:46",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Native Query with example",
+      "Hibernate Native Query",
+      "HQL"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1137",
+    "title": "Hibernate Entity Object States | LifeCycle States",
+    "slug": "hibernate-entity-object-states-lifecycle-states",
+    "date": "2020-02-19 00:05:00",
+    "category": "hibernate",
+    "category_name": "Hibernate",
+    "tags": [
+      "Hibernate Entity Object States",
+      "Hibernate Entity LifeCycle States",
+      "Transient object",
+      "Persistent Object",
+      "Detached Object"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1247",
+    "title": "Apache Kafka Configuration| Kafka Settings",
+    "slug": "how-to-configure-kafka",
+    "date": "2020-03-27 19:15:41",
+    "category": "kafka",
+    "category_name": "Kafka",
+    "tags": [
+      "Apache Kafka Configuration",
+      "how to configure kafka",
+      "Kafka Settings"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1159",
+    "title": "Spring ResponseEntity, ResponseBody, ResonseStatus",
+    "slug": "spring-responseentity-responsebody-resonsestatus",
+    "date": "2021-01-28 23:36:00",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Spring ResponseEntity",
+      "ResponseBody",
+      "ResonseStatus",
+      "Responseentity",
+      "@Controller + @ResponseBody in spring"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1162",
+    "title": "Spring boot Exception Handling - Using @ExceptionHandler @ControllerAdvice",
+    "slug": "spring-boot-exception-handling",
+    "date": "2020-02-26 12:12:00",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Spring boot Exception Handling",
+      "Spring Exception Handling",
+      "ControllerAdvice",
+      "Custom Exception"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1183",
+    "title": "REST Webservices naming guidelines",
+    "slug": "rest-webservices-naming-guidelines",
+    "date": "2020-03-01 15:34:10",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "REST Webservices naming guidelines",
+      "REST WebServices best practices"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1197",
+    "title": "REST WebServices Statelessness",
+    "slug": "rest-webservices-statelessness",
+    "date": "2020-03-01 12:02:00",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "REST WebServices Statelessness",
+      "REST",
+      "Advantages of REST being Stateless"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1212",
+    "title": "Fail-fast and Fail-safe iterators in java",
+    "slug": "fail-fast-and-fail-safe-iterators-in-java",
+    "date": "2020-03-18 18:27:00",
+    "category": "java-collections",
+    "category_name": "Java-Collections",
+    "tags": [
+      "Fail fast and Fail safe iterators in java",
+      "Difference between fail-fast and fail-safe iterators",
+      "example of fail-safe iterator",
+      "example of fail-fast iterator"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1257",
+    "title": "REST API Security",
+    "slug": "rest-api-security",
+    "date": "2020-04-01 22:30:00",
+    "category": "rest",
+    "category_name": "Rest",
+    "tags": [
+      "Secure REST APIs",
+      "REST API Security",
+      "Ways to Secure APIs"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1363",
+    "title": "Design Patterns for application development",
+    "slug": "design-patterns-for-application-development",
+    "date": "2020-05-12 12:18:52",
+    "category": "blog",
+    "category_name": "Blog",
+    "tags": [
+      "Design Patterns for application development",
+      "Design Patterns",
+      "How do you find a right design pattern ?",
+      "Types of Design Patterns"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1321",
+    "title": "Spring security with spring boot example",
+    "slug": "spring-security-with-spring-boot-example",
+    "date": "2020-04-11 18:41:14",
+    "category": "springboot",
+    "category_name": "SpringBoot",
+    "tags": [
+      "Spring security with spring boot example",
+      "Spring security with spring boot",
+      "Spring security spring boot",
+      "Spring security example"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1422",
+    "title": "Microservices Design Patterns",
+    "slug": "microservices-design-patterns",
+    "date": "2020-07-06 01:17:49",
+    "category": "blog",
+    "category_name": "Blog",
+    "tags": [
+      "Microservices Design Patterns",
+      "Design pattern in microservices",
+      "microservices",
+      "Design Patterns"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1445",
+    "title": "How to create a README file",
+    "slug": "how-to-create-a-readme-file",
+    "date": "2020-07-11 23:03:21",
+    "category": "git",
+    "category_name": "Git",
+    "tags": [
+      "How to create a README file",
+      "git readme file",
+      "readme"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1567",
+    "title": "State and Props in React",
+    "slug": "state-and-props-in-react",
+    "date": "2020-12-30 00:33:42",
+    "category": "reactjs",
+    "category_name": "ReactJs",
+    "tags": [],
+    "excerpt": ""
+  },
+  {
+    "id": "1575",
+    "title": "API call in Reactjs using fetch method",
+    "slug": "api-call-in-reactjs",
+    "date": "2020-12-30 00:54:54",
+    "category": "reactjs",
+    "category_name": "ReactJs",
+    "tags": [
+      "fetch api",
+      "React UseEffect",
+      "api call in reactjs"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1583",
+    "title": "Virtual DOM",
+    "slug": "react-virtual-dom",
+    "date": "2020-12-30 01:05:17",
+    "category": "reactjs",
+    "category_name": "ReactJs",
+    "tags": [
+      "react virtual dom",
+      "virtual dom",
+      "vdom"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1586",
+    "title": "Lifecycle  methods in Reactjs",
+    "slug": "lifecycle-methods-in-react",
+    "date": "2020-12-30 01:16:15",
+    "category": "reactjs",
+    "category_name": "ReactJs",
+    "tags": [
+      "reactjs",
+      "lifecycle methods in react"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1590",
+    "title": "JSX - Reactjs",
+    "slug": "jsx-reactjs",
+    "date": "2020-12-30 01:28:32",
+    "category": "reactjs",
+    "category_name": "ReactJs",
+    "tags": [
+      "JSX",
+      "reactjs jsx"
+    ],
+    "excerpt": ""
+  },
+  {
+    "id": "1607",
+    "title": "React Router",
+    "slug": "react-router",
+    "date": "2021-01-04 01:05:51",
+    "category": "reactjs",
+    "category_name": "ReactJs",
+    "tags": [
+      "react router",
+      "react router dom",
+      "reactjs programmertoday"
+    ],
+    "excerpt": ""
+  }
+]

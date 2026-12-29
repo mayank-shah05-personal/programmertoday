@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import { TRACKS } from '../../utils/navigation';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const allTutorials = await getCollection('tutorials');
+  const allPages = await getCollection('pages');
+
+  // Collect all category slugs and track mappings
+  const categoryMap = new Map<string, any[]>();
+
+  allTutorials.forEach(t => {
+    const cat = t.data.category;
+    if (!categoryMap.has(cat)) {
+      categoryMap.set(cat, []);
+    }
+    categoryMap.get(cat)!.push(t);
+  });
+
+  // Also include tracks that group multiple categories (like java-tutorials)
+  const paths: any[] = [];
+
+  // 1. Direct category pages
+  for (const [catSlug, tutorials] of categoryMap.entries()) {
+    paths.push({
+      params: { category: catSlug },
+      props: {
+        categorySlug: catSlug,
+        tutorials,
+        allCategoryTutorials: tutorials,
+      },
+    });
+  }
+
+  // 2. Track grouped pages (e.g. java-tutorials covering java-core, java-collections, etc.)
+  for (const track of TRACKS) {
+    if (!categoryMap.has(track.id)) {
+      const trackTutorials = allTutorials.filter(t => track.categorySlugs.includes(t.data.category));
+      if (trackTutorials.length > 0) {
+        paths.push({
+          params: { category: track.id },
+          props: {
+            categorySlug: track.id,
+            tutorials: trackTutorials,
+            allCategoryTutorials: trackTutorials,
+          },
+        });
+      }
+    }
+  }
+
+  return paths;
+}
+
+const { categorySlug, tutorials, allCategoryTutorials } = Astro.props;
+
+// Find track info if available
+const track = TRACKS.find(t => t.id === categorySlug || t.categorySlugs.includes(categorySlug));
+const trackTitle = track ? track.title : (tutorials[0]?.data.categoryName || categorySlug);
+
+const sidebarItems = allCategoryTutorials.map(t => ({
+  title: t.data.title,
+  slug: t.data.slug,
+  category: t.data.category,
+}));
+---
+
+<BaseLayout title={`${trackTitle} | ProgrammerToday`} description={`Tutorials on ${trackTitle}`}>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row gap-8">
+      <Sidebar
+        currentCategory={categorySlug}
+        items={sidebarItems}
+        trackTitle={trackTitle}
+      />
+
+      <div class="flex-1 py-8 max-w-4xl min-w-0">
+        <!-- Track Header -->
+        <div class="p-8 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white mb-10 shadow-lg">
+          <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-white/20 text-white">
+            Topic Overview
+          </span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold mt-3">
+            {trackTitle}
+          </h1>
+          <p class="text-blue-100 text-sm sm:text-base mt-2 max-w-2xl leading-relaxed">
+            {track?.description || `Explore all step-by-step guides and tutorials in ${trackTitle}.`}
+          </p>
+        </div>
+
+        <!-- Tutorials in this track -->
+        <div class="space-y-4">
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4">
+            Tutorials in this track ({tutorials.length})
+          </h2>
+
+          <div class="grid grid-cols-1 gap-4">
+            {tutorials.map(tut => (
+              <a
+                href={`/${tut.data.category}/${tut.data.slug}`}
+                class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500 transition-all flex items-center justify-between group"
+              >
+                <div>
+                  <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">
+                    {tut.data.title}
+                  </h3>
+                  {tut.data.excerpt && (
+                    <p class="text-xs text-slate-500 mt-1 line-clamp-1">{tut.data.excerpt}</p>
+                  )}
+                </div>
+                <span class="text-blue-600 dark:text-blue-400 font-bold text-sm group-hover:translate-x-1 transition-transform ml-4 shrink-0">
+                  Read &rarr;
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

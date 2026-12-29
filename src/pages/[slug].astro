@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+import { TRACKS } from '../utils/navigation';
+
+export async function getStaticPaths() {
+  const allPages = await getCollection('pages');
+  const allTutorials = await getCollection('tutorials');
+  
+  const categorySlugs = new Set([
+    ...allTutorials.map(t => t.data.category),
+    ...TRACKS.map(t => t.id)
+  ]);
+
+  return allPages
+    .filter(page => !categorySlugs.has(page.data.slug))
+    .map(page => ({
+      params: { slug: page.data.slug },
+      props: { page },
+    }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+---
+
+<BaseLayout title={`${page.data.title} | ProgrammerToday`}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="mb-8 pb-6 border-b border-slate-200 dark:border-slate-800">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+        {page.data.title}
+      </h1>
+    </div>
+
+    <div class="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">
+      <Content />
+    </div>
+  </div>
+</BaseLayout>

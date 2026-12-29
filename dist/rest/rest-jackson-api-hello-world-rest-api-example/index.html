@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="generator" content="Astro v5.18.2"><title>REST Jackson API Hello World REST API Example | ProgrammerToday</title><meta name="description" content="Tutorial on REST Jackson API Hello World REST API Example covering concepts, architecture, and code examples."><!-- Open Graph / Meta --><meta property="og:type" content="website"><meta property="og:title" content="REST Jackson API Hello World REST API Example | ProgrammerToday"><meta property="og:description" content="Tutorial on REST Jackson API Hello World REST API Example covering concepts, architecture, and code examples."><!-- Google Fonts Preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_slug_.CulQNgUi.css"></head> <body class="min-h-screen flex flex-col font-['Plus_Jakarta_Sans',sans-serif]"> <header class="sticky top-0 z-40 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4"> <!-- Logo & Branding --> <div class="flex items-center gap-3"> <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Open menu"> <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path> </svg> </button> <a href="/" class="flex items-center gap-2.5 group"> <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+&lt;/&gt;
+</div> <div class="flex flex-col"> <span class="font-extrabold text-lg tracking-tight text-slate-900 dark:text-white leading-none">
+Programmer<span class="text-blue-600 dark:text-blue-400">Today</span> </span> <span class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Free Tech Tutorials</span> </div> </a> </div> <!-- Desktop Navigation Links --> <nav class="hidden lg:flex items-center gap-1 xl:gap-2"> <a href="/" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Home </a><a href="/java-tutorials" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Java </a><a href="/springboot" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Spring Boot </a><a href="/rest" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors bg-blue-50 text-blue-600 dark:bg-blue-950/50 dark:text-blue-400 font-semibold"> REST </a><a href="/hibernate" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Hibernate </a><a href="/angular" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Angular </a><a href="/reactjs" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> React </a><a href="/kafka" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Kafka </a><a href="/docker" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Docker </a><a href="/blog" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Blog </a><a href="/about-us" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> About </a> </nav> <!-- Actions (Search & Dark Mode) --> <div class="flex items-center gap-2"> <!-- Search Trigger Button --> <button id="search-btn" class="flex items-center gap-2 px-3 py-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700/80 rounded-xl border border-slate-200/80 dark:border-slate-700/80 transition-colors" aria-label="Search articles"> <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path> </svg> <span class="hidden sm:inline">Search tutorials...</span> <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 text-slate-400 font-mono">⌘K</kbd> </button> <!-- Theme Toggle --> <button id="theme-toggle" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle dark mode"> <!-- Sun icon --> <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path> </svg> <!-- Moon icon --> <svg id="moon-icon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path> </svg> </button> </div> </div> <!-- Mobile Dropdown Navigation --> <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-2 pb-4 space-y-1"> <a href="/" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Home </a><a href="/java-tutorials" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Java </a><a href="/springboot" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Spring Boot </a><a href="/rest" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> REST </a><a href="/hibernate" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Hibernate </a><a href="/angular" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Angular </a><a href="/reactjs" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> React </a><a href="/kafka" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Kafka </a><a href="/docker" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Docker </a><a href="/blog" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Blog </a><a href="/about-us" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> About </a> </div> </header> <script type="module">const e=document.getElementById("mobile-menu-btn"),t=document.getElementById("mobile-menu");e?.addEventListener("click",()=>{t?.classList.toggle("hidden")});const m=document.getElementById("theme-toggle");m?.addEventListener("click",()=>{document.documentElement.classList.contains("dark")?(document.documentElement.classList.remove("dark"),localStorage.setItem("theme","light")):(document.documentElement.classList.add("dark"),localStorage.setItem("theme","dark"))});localStorage.theme==="dark"||!("theme"in localStorage)&&window.matchMedia("(prefers-color-scheme: dark)").matches?document.documentElement.classList.add("dark"):document.documentElement.classList.remove("dark");</script> <main class="flex-1">  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex flex-col lg:flex-row gap-8"> <!-- Sidebar --> <aside class="w-full lg:w-64 shrink-0 border-r border-slate-200 dark:border-slate-800 lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] lg:overflow-y-auto py-6 px-4 bg-white/50 dark:bg-slate-900/50"> <div class="mb-4 pb-3 border-b border-slate-200 dark:border-slate-800"> <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+Track Navigation
+</span> <h3 class="text-base font-extrabold text-slate-900 dark:text-white mt-0.5"> RESTful WebServices </h3> </div> <nav class="space-y-1"> <a href="/rest/idempotency-rest-http-methods" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">Idempotency - REST Http methods</span> </a><a href="/rest/rest-jackson-api-hello-world-rest-api-example" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all bg-blue-600 text-white font-semibold shadow-sm"> <span class="w-1.5 h-1.5 rounded-full bg-white"></span> <span class="line-clamp-2 leading-snug">REST Jackson API Hello World REST API Example</span> </a><a href="/rest/rest-jersey-hello-world-rest-api-example" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">REST Jersey Hello World REST API Example</span> </a><a href="/rest/rest-webservices-naming-guidelines" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">REST Webservices naming guidelines</span> </a><a href="/rest/rest-webservices-statelessness" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">REST WebServices Statelessness</span> </a><a href="/rest/rest-api-security" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">REST API Security</span> </a><a href="/rest/restful-http-status-codes" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">RESTful HTTP Status Codes</span> </a><a href="/rest/why-dont-browsers-support-put-and-delete-requests" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">Why don&#39;t browsers support PUT and DELETE requests ?</span> </a> </nav> </aside> <!-- Main Article Reader --> <article class="flex-1 py-8 max-w-4xl min-w-0"> <!-- Breadcrumb --> <nav class="flex items-center gap-2 text-xs font-medium text-slate-500 mb-4"> <a href="/" class="hover:text-blue-600">Home</a> <span>/</span> <a href="/rest" class="hover:text-blue-600">Rest</a> <span>/</span> <span class="text-slate-800 dark:text-slate-200 truncate">REST Jackson API Hello World REST API Example</span> </nav> <!-- Header --> <div class="mb-8 pb-6 border-b border-slate-200 dark:border-slate-800"> <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 mb-3"> <span>Rest</span> </div> <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight"> REST Jackson API Hello World REST API Example </h1> <p class="text-xs text-slate-400 mt-2">
+Published on December 11, 2019 </p> </div> <!-- Table of Contents --> <nav class="p-4 bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 rounded-xl my-6"><div class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">
+Table of Contents
+</div><ul class="space-y-1.5 text-sm"><li class><a href="#tools-used" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Tools used</a></li><li class><a href="#these-steps-are-followed-in-this-tutorial" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">These steps are followed in this tutorial,</a></li><li class><a href="#its-damn-easy" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">it’s Damn Easy !</a></li><li class><a href="#pom-dependencies" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">POM Dependencies</a></li><li class><a href="#1-api-code" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">1. API code</a></li><li class><a href="#2-model-class" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">2. Model Class</a></li><li class><a href="#3-webxml" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">3. Web.xml</a></li><li class><a href="#test-the-code" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">TEST the code</a></li><li class><a href="#summary" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Summary</a></li></ul></nav> <!-- Article Body --> <div class="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">  <p>In this article we will learn how to use JACKSON api in a jersey based rest web services project in java. Jersey uses Jackson to convert object to / form JSON. In this tutorial, we show you how to convert a “Track” object into JSON format, and return it back to user.<br></p>
+<h2 id="tools-used">Tools used</h2>
+<blockquote class="wp-block-quote"><p>Maven<br>JDK 1.8 (even 1.6 would work fine)<br>Eclipse/IntelliJ(you can use whichever you are comfortable with)<br>Tomcat Server 8</p></blockquote>
+<h2 id="these-steps-are-followed-in-this-tutorial">These steps are followed in this tutorial,</h2>
+<h2 id="its-damn-easy">it’s Damn Easy !</h2>
+<p><strong>Step 1</strong>: create a java web project in eclipse and convert it to maven project.<br><strong>Step 2</strong>: add jersey jackson dependency in pom.xml and update the project.<br><strong>Step 3</strong>: create an API class.<br><strong>Step 4</strong>: in the web.xml add the servlet and servlet mapping.<br><strong>Step 5</strong>: Just run the project, <strong>Hurray !</strong><br></p>
+<h2 id="pom-dependencies">POM Dependencies</h2>
+<pre class="wp-block-preformatted">&#x3C;properties>
+    &#x3C;jersey2.version>2.28&#x3C;/jersey2.version>
+    &#x3C;jaxrs.version>2.0.1&#x3C;/jaxrs.version>
+&#x3C;/properties>
+
+&#x3C;dependencies>
+  &#x3C;!-- JAX-RS -->
+      &#x3C;dependency>
+          &#x3C;groupId>javax.ws.rs&#x3C;/groupId>
+          &#x3C;artifactId>javax.ws.rs-api&#x3C;/artifactId>
+          &#x3C;version>${jaxrs.version}&#x3C;/version>
+      &#x3C;/dependency>
+      &#x3C;!-- Jersey 2.28 -->
+      &#x3C;dependency>
+          &#x3C;groupId>org.glassfish.jersey.containers&#x3C;/groupId>
+          &#x3C;artifactId>jersey-container-servlet&#x3C;/artifactId>
+          &#x3C;version>${jersey2.version}&#x3C;/version>
+      &#x3C;/dependency>
+      &#x3C;dependency>
+          &#x3C;groupId>org.glassfish.jersey.core&#x3C;/groupId>
+          &#x3C;artifactId>jersey-server&#x3C;/artifactId>
+          &#x3C;version>${jersey2.version}&#x3C;/version>
+      &#x3C;/dependency>
+      &#x3C;dependency>
+          &#x3C;groupId>org.glassfish.jersey.inject&#x3C;/groupId>
+          &#x3C;artifactId>jersey-hk2&#x3C;/artifactId>
+          &#x3C;version>2.28&#x3C;/version>
+      &#x3C;/dependency>
+
+      &#x3C;!-- https://mvnrepository.com/artifact/org.glassfish.jersey.media/
+        jersey-media-json-jackson -->
+      &#x3C;dependency>
+        &#x3C;groupId>org.glassfish.jersey.media&#x3C;/groupId>
+        &#x3C;artifactId>jersey-media-json-jackson&#x3C;/artifactId>
+        &#x3C;version>2.28&#x3C;/version>
+      &#x3C;/dependency>
+&#x3C;/dependencies>
+  </pre>
+<p>Note: What happens when you do not add jersey-media-json-jackson jar in pom.xml ? The API when hit returns a SEVERE exception:<br><code>SEVERE: MessageBodyWriter not found for media type=application/json, type=class com.programmertoday.restjersey.model.Department, genericType=class com.programmertoday.restjersey.model.Department.</code><br>Because the resource is trying to produce an object of type json, but it does not find any convertor which converts Object into a json, hence adding the above jackson jar resolves this issue.<br></p>
+<h2 id="1-api-code">1. API code</h2>
+<pre class="wp-block-preformatted">package com.programmertoday.restjersey.api;
+
+import javax.ws.rs.GET;
+import javax.ws.rs.Path;
+
+@Path("/api")
+public class JerseyResource {
+
+  @GET
+  @Path("/department")
+  @Produces(MediaType.APPLICATION_JSON)
+    public Department getDepartment()
+    {
+          return new Department("IT","Information Technology");
+    }
+}
+   </pre>
+<h2 id="2-model-class">2. Model Class</h2>
+<pre class="wp-block-preformatted">package com.programmertoday.restjersey.model;
+
+public class Department {
+
+  private String depName;
+  private String depCode;
+
+  public Department(String a, String b) {
+    this.depCode = a;
+    this.depName = b;
+  }
+
+  public String getDepName() {
+    return depName;
+  }
+
+  public void setDepName(String depName) {
+    this.depName = depName;
+  }
+
+  public String getDepCode() {
+    return depCode;
+  }
+
+  public void setDepCode(String depCode) {
+    this.depCode = depCode;
+  }
+}
+    </pre>
+<h2 id="3-webxml">3. Web.xml</h2>
+<pre class="wp-block-preformatted">&#x3C;?xml version="1.0" encoding="UTF-8"?>
+&#x3C;web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xmlns="http://java.sun.com/xml/ns/javaee" 
+xsi:schemaLocation="http://java.sun.com/xml/ns/javaee 
+http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" 
+id="WebApp_ID" version="3.0">
+
+&#x3C;display-name>RESTful_Project&#x3C;/display-name>
+  &#x3C;welcome-file-list>
+    &#x3C;welcome-file>index.html&#x3C;/welcome-file>
+    &#x3C;welcome-file>index.htm&#x3C;/welcome-file>
+    &#x3C;welcome-file>index.jsp&#x3C;/welcome-file>
+    &#x3C;welcome-file>default.html&#x3C;/welcome-file>
+    &#x3C;welcome-file>default.htm&#x3C;/welcome-file>
+    &#x3C;welcome-file>default.jsp&#x3C;/welcome-file>
+  &#x3C;/welcome-file-list>
+  
+  &#x3C;servlet>
+        &#x3C;servlet-name>jersey-serlvet&#x3C;/servlet-name>
+        &#x3C;servlet-class>org.glassfish.jersey.servlet.ServletContainer&#x3C;/servlet-class>
+        &#x3C;init-param>
+              &#x3C;param-name>jersey.config.server.provider.packages&#x3C;/param-name>
+              &#x3C;param-value>com.programmertoday.restjersey.api&#x3C;/param-value>
+        &#x3C;/init-param>
+        &#x3C;load-on-startup>1&#x3C;/load-on-startup>
+    &#x3C;/servlet>
+    
+    &#x3C;servlet-mapping>
+        &#x3C;servlet-name>jersey-serlvet&#x3C;/servlet-name>
+        &#x3C;url-pattern>/rest/*&#x3C;/url-pattern>
+    &#x3C;/servlet-mapping>
+      
+&#x3C;/web-app>
+      </pre>
+<h2 id="test-the-code">TEST the code</h2>
+<p>Add a tomcat server and run the project !!</p>
+<p>Using any REST client OR any web browser like google chrome open the below url to hit the api.</p>
+<p>http://localhost:8080/RESTful_Project/rest/api/department</p>
+<pre class="wp-block-preformatted">{"depName":"Information Technology","depCode":"IT"}
+</pre>
+<h2 id="summary">Summary</h2>
+<p>In this article we learnt how to create a simple Jersey based REST API with JACKSON, which leverages us to convert the model class to JSON on the fly. There is no need to write a JSON Array explicitly for this. It's Super simple and easy !.<br>Hope you liked the article !</p>
+<hr class="wp-block-separator is-style-dots">  </div> <!-- Tags --> <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800"> <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">Related Topics</span> <div class="flex flex-wrap gap-2"> <span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+#REST </span><span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+#REST Jackson API hello world example </span><span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+#REST jackson api </span> </div> </div> <!-- Prev / Next Pagination Buttons --> <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4"> <a href="/rest/idempotency-rest-http-methods" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col"> <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
+&larr; Previous Tutorial
+</span> <span class="text-sm font-bold text-slate-800 dark:text-slate-100 mt-1 line-clamp-1"> Idempotency - REST Http methods </span> </a> <a href="/rest/rest-jersey-hello-world-rest-api-example" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col text-right sm:items-end"> <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
+Next Tutorial &rarr;
+</span> <span class="text-sm font-bold text-slate-800 dark:text-slate-100 mt-1 line-clamp-1"> REST Jersey Hello World REST API Example </span> </a> </div> </article> </div> </div>  </main> <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 mt-20"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <div class="grid grid-cols-1 md:grid-cols-4 gap-8"> <!-- Col 1: Brand --> <div class="md:col-span-2 space-y-4"> <a href="/" class="flex items-center gap-2.5"> <div class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-base shadow-sm">
+&lt;/&gt;
+</div> <span class="font-bold text-lg text-slate-900 dark:text-white">
+Programmer<span class="text-blue-600 dark:text-blue-400">Today</span> </span> </a> <p class="text-sm text-slate-600 dark:text-slate-400 max-w-sm leading-relaxed">
+Free technical tutorials, simplified explanations, and interview preparation for Java, Spring Boot, REST APIs, Microservices, Angular, React, Docker, and Kafka.
+</p> <div class="text-xs text-slate-400 dark:text-slate-500">
+Built with Astro & GitHub Pages &bull; Open Source Education
+</div> </div> <!-- Col 2: Popular Tracks --> <div> <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Popular Tracks</h3> <ul class="space-y-2 text-sm"> <li> <a href="/java-tutorials" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Java Track </a> </li><li> <a href="/springboot" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Spring Boot </a> </li><li> <a href="/rest" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> RESTful WebServices </a> </li><li> <a href="/hibernate" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Hibernate &amp; JPA </a> </li><li> <a href="/angular" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Angular &amp; TypeScript </a> </li> </ul> </div> <!-- Col 3: Quick Links --> <div> <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Resources</h3> <ul class="space-y-2 text-sm"> <li> <a href="/about-us" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+About Us
+</a> </li> <li> <a href="/privacy-policy-2" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+Privacy Policy
+</a> </li> <li> <a href="/blog" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+Tech Blog
+</a> </li> </ul> </div> </div> <div class="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500"> <p>&copy; 2026 ProgrammerToday. All rights reserved.</p> <p class="text-slate-400">Made for developers with ❤️</p> </div> </div> </footer> <div id="search-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4 overflow-y-auto"> <div class="relative w-full max-w-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden animate-in fade-in duration-150"> <!-- Search Input Bar --> <div class="flex items-center px-4 py-3.5 border-b border-slate-200 dark:border-slate-800 gap-3"> <svg class="w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path> </svg> <input id="search-input" type="text" placeholder="Search 100+ tutorials (e.g. HashMap, Spring Security, RxJS, Kafka)..." class="w-full bg-transparent border-0 focus:outline-none focus:ring-0 text-slate-900 dark:text-white placeholder-slate-400 text-base" autocomplete="off"> <button id="close-search-btn" class="px-2 py-1 text-xs text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 bg-slate-100 dark:bg-slate-800 rounded-md font-mono">
+ESC
+</button> </div> <!-- Search Results List --> <div id="search-results" class="max-h-96 overflow-y-auto p-3 space-y-1 divide-y divide-slate-100 dark:divide-slate-800/40"> <div id="search-placeholder" class="py-12 text-center text-slate-400 text-sm">
+Type to search across all tutorials and pages...
+</div> </div> <!-- Modal Footer --> <div class="px-4 py-2.5 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-400"> <span>Pro tip: Press <kbd class="px-1 py-0.5 bg-white dark:bg-slate-700 rounded border border-slate-200 dark:border-slate-600 font-mono">⌘K</kbd> anywhere</span> <span>ProgrammerToday Instant Search</span> </div> </div> </div> <script type="module">let d=[],l=!1;const s=document.getElementById("search-modal"),a=document.getElementById("search-input"),r=document.getElementById("search-results"),g=document.getElementById("search-btn"),x=document.getElementById("close-search-btn");async function y(){if(!l)try{d=await(await fetch("/search.json")).json(),l=!0}catch(e){console.error("Failed to load search index:",e)}}function i(){s?.classList.remove("hidden"),y(),setTimeout(()=>a?.focus(),50)}function c(){s?.classList.add("hidden"),a&&(a.value=""),o([])}g?.addEventListener("click",i);x?.addEventListener("click",c);s?.addEventListener("click",e=>{e.target===s&&c()});window.addEventListener("keydown",e=>{(e.metaKey||e.ctrlKey)&&e.key==="k"&&(e.preventDefault(),s?.classList.contains("hidden")?i():c()),e.key==="Escape"&&!s?.classList.contains("hidden")&&c()});function o(e){if(r){if(e.length===0){const t=a?.value.trim();t?r.innerHTML=`<div class="py-8 text-center text-slate-400 text-sm">No tutorials found for "${t}"</div>`:r.innerHTML='<div class="py-12 text-center text-slate-400 text-sm">Type to search across all tutorials and pages...</div>';return}r.innerHTML=e.map(t=>`
+      <a href="/${t.category}/${t.slug}" class="block p-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-semibold text-sm text-slate-900 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400">
+            ${t.title}
+          </span>
+          <span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 border border-slate-200 dark:border-slate-700">
+            ${t.categoryName||t.category}
+          </span>
+        </div>
+        ${t.excerpt?`<p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">${t.excerpt}</p>`:""}
+      </a>
+    `).join("")}}a?.addEventListener("input",()=>{const e=a.value.toLowerCase().trim();if(!e){o([]);return}const t=d.filter(n=>{const u=n.title?.toLowerCase().includes(e),h=n.tags?.some(f=>f.toLowerCase().includes(e)),p=n.category?.toLowerCase().includes(e)||n.categoryName?.toLowerCase().includes(e);return u||h||p}).slice(0,10);o(t)});</script> <!-- Code Block Copy Script --> <script type="module">document.querySelectorAll("pre").forEach(t=>{const o=document.createElement("div");o.className="relative group",t.parentNode?.insertBefore(o,t),o.appendChild(t);const e=document.createElement("button");e.className="absolute top-3 right-3 px-2.5 py-1 text-xs rounded-lg bg-slate-800/80 text-slate-300 opacity-0 group-hover:opacity-100 transition-opacity border border-slate-700 hover:bg-slate-700",e.innerText="Copy",e.addEventListener("click",async()=>{const n=t.querySelector("code")?.innerText||t.innerText;await navigator.clipboard.writeText(n),e.innerText="Copied!",setTimeout(()=>e.innerText="Copy",2e3)}),o.appendChild(e)});</script> </body> </html>

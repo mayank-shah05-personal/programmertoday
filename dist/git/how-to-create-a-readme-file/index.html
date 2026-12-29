@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="generator" content="Astro v5.18.2"><title>How to create a README file | ProgrammerToday</title><meta name="description" content="Tutorial on How to create a README file covering concepts, architecture, and code examples."><!-- Open Graph / Meta --><meta property="og:type" content="website"><meta property="og:title" content="How to create a README file | ProgrammerToday"><meta property="og:description" content="Tutorial on How to create a README file covering concepts, architecture, and code examples."><!-- Google Fonts Preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/_slug_.CulQNgUi.css"></head> <body class="min-h-screen flex flex-col font-['Plus_Jakarta_Sans',sans-serif]"> <header class="sticky top-0 z-40 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4"> <!-- Logo & Branding --> <div class="flex items-center gap-3"> <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Open menu"> <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path> </svg> </button> <a href="/" class="flex items-center gap-2.5 group"> <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+&lt;/&gt;
+</div> <div class="flex flex-col"> <span class="font-extrabold text-lg tracking-tight text-slate-900 dark:text-white leading-none">
+Programmer<span class="text-blue-600 dark:text-blue-400">Today</span> </span> <span class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Free Tech Tutorials</span> </div> </a> </div> <!-- Desktop Navigation Links --> <nav class="hidden lg:flex items-center gap-1 xl:gap-2"> <a href="/" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Home </a><a href="/java-tutorials" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Java </a><a href="/springboot" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Spring Boot </a><a href="/rest" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> REST </a><a href="/hibernate" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Hibernate </a><a href="/angular" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Angular </a><a href="/reactjs" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> React </a><a href="/kafka" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Kafka </a><a href="/docker" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Docker </a><a href="/blog" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> Blog </a><a href="/about-us" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-colors text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> About </a> </nav> <!-- Actions (Search & Dark Mode) --> <div class="flex items-center gap-2"> <!-- Search Trigger Button --> <button id="search-btn" class="flex items-center gap-2 px-3 py-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700/80 rounded-xl border border-slate-200/80 dark:border-slate-700/80 transition-colors" aria-label="Search articles"> <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path> </svg> <span class="hidden sm:inline">Search tutorials...</span> <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 text-slate-400 font-mono">⌘K</kbd> </button> <!-- Theme Toggle --> <button id="theme-toggle" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle dark mode"> <!-- Sun icon --> <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path> </svg> <!-- Moon icon --> <svg id="moon-icon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path> </svg> </button> </div> </div> <!-- Mobile Dropdown Navigation --> <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-2 pb-4 space-y-1"> <a href="/" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Home </a><a href="/java-tutorials" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Java </a><a href="/springboot" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Spring Boot </a><a href="/rest" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> REST </a><a href="/hibernate" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Hibernate </a><a href="/angular" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Angular </a><a href="/reactjs" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> React </a><a href="/kafka" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Kafka </a><a href="/docker" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Docker </a><a href="/blog" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> Blog </a><a href="/about-us" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"> About </a> </div> </header> <script type="module">const e=document.getElementById("mobile-menu-btn"),t=document.getElementById("mobile-menu");e?.addEventListener("click",()=>{t?.classList.toggle("hidden")});const m=document.getElementById("theme-toggle");m?.addEventListener("click",()=>{document.documentElement.classList.contains("dark")?(document.documentElement.classList.remove("dark"),localStorage.setItem("theme","light")):(document.documentElement.classList.add("dark"),localStorage.setItem("theme","dark"))});localStorage.theme==="dark"||!("theme"in localStorage)&&window.matchMedia("(prefers-color-scheme: dark)").matches?document.documentElement.classList.add("dark"):document.documentElement.classList.remove("dark");</script> <main class="flex-1">  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex flex-col lg:flex-row gap-8"> <!-- Sidebar --> <aside class="w-full lg:w-64 shrink-0 border-r border-slate-200 dark:border-slate-800 lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] lg:overflow-y-auto py-6 px-4 bg-white/50 dark:bg-slate-900/50"> <div class="mb-4 pb-3 border-b border-slate-200 dark:border-slate-800"> <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+Track Navigation
+</span> <h3 class="text-base font-extrabold text-slate-900 dark:text-white mt-0.5"> Git, Maven &amp; Gradle </h3> </div> <nav class="space-y-1"> <a href="/git/git-merge-vs-rebase" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">Git Merge Vs Rebase</span> </a><a href="/git/how-to-create-a-readme-file" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all bg-blue-600 text-white font-semibold shadow-sm"> <span class="w-1.5 h-1.5 rounded-full bg-white"></span> <span class="line-clamp-2 leading-snug">How to create a README file</span> </a><a href="/maven-gradle/gradle-build-tools-guide" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">Gradle Build Tool - Guide</span> </a><a href="/maven-gradle/maven-build-tool-guide" class="flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"> <span class="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span> <span class="line-clamp-2 leading-snug">Maven Build Tool - Guide</span> </a> </nav> </aside> <!-- Main Article Reader --> <article class="flex-1 py-8 max-w-4xl min-w-0"> <!-- Breadcrumb --> <nav class="flex items-center gap-2 text-xs font-medium text-slate-500 mb-4"> <a href="/" class="hover:text-blue-600">Home</a> <span>/</span> <a href="/git" class="hover:text-blue-600">Git</a> <span>/</span> <span class="text-slate-800 dark:text-slate-200 truncate">How to create a README file</span> </nav> <!-- Header --> <div class="mb-8 pb-6 border-b border-slate-200 dark:border-slate-800"> <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 mb-3"> <span>Git</span> </div> <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight"> How to create a README file </h1> <p class="text-xs text-slate-400 mt-2">
+Published on July 11, 2020 </p> </div> <!-- Table of Contents --> <nav class="p-4 bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 rounded-xl my-6"><div class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">
+Table of Contents
+</div><ul class="space-y-1.5 text-sm"><li class><a href="#how-to-create-readme-file-for-your-git-code" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">How to create README file for your git code</a></li><li class="ml-4"><a href="#how-to-create-a-readme" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">How to create a README?</a></li><li class><a href="#steps-to-create-a-readmemd" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Steps to create a README.md:</a></li></ul></nav> <!-- Article Body --> <div class="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">  <h2 id="how-to-create-readme-file-for-your-git-code">How to create README file for your git code</h2>
+<h4 id="what-is-a-readme">What is a README?</h4>
+<p>A well formatted text file that is used to document important information about your GIT project for any user who starts to use it for the first time.</p>
+<h4 id="sample-readmemd-file">Sample README.md file</h4>
+<figure class="wp-block-image size-large"><img src="/uploads/2020/07/image-9.png" alt="" class="wp-image-1533"></figure>
+<p>Generally there is just 1 README.md file per project. But if needed it can also be created for each module in a project.</p>
+<h3 id="how-to-create-a-readme">How to create a README?</h3>
+<p>Most commonly used format for README files are <strong><em>markdown</em></strong> language. That's why you see a file extension '.md'. markdown language can be thought similar to HTML.</p>
+<h2 id="steps-to-create-a-readmemd">Steps to create a README.md:</h2>
+<p>When a new git project is created a blank markdown file README.md file is created automatically.</p>
+<ol><li>Open the README.md file using a text editor. You can use text editor like Notepad, notepad++, Sublime etc. <br></li><li>Edit the file using markdown language. Learn markdown language syntax from here.<br></li><li>Commit the file to git to see the preview . Alternatively,  you can use any editor like  Atom, Emacs, Sublime Text<a href="https://github.com/atom/markdown-preview">, </a>Vim to create and preview the file.</li></ol>
+<p>You can also directly open the file in Git UI and edit it using the markdown language. Git UI also has an option to Preview the file .</p>
+<p>That’s It !</p>
+<h4 id="sample-readme-file">Sample README File:</h4>
+<p>Find below the template of a README.md file written using markdown language syntax.</p>
+<p>Copy the below to any text editor to begin creating your README.md file.</p>
+<pre class="astro-code github-dark-dimmed" style="background-color:#22272e;color:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="java"><code><span class="line"><span style="color:#ADBAC7"># Header H1</span></span>
+<span class="line"><span style="color:#ADBAC7">Header H1 is used to display the Project heading. </span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#ADBAC7">## Sub Topic Headings H2</span></span>
+<span class="line"><span style="color:#ADBAC7">Sub Topic Headings H2 is used </span><span style="color:#F47067">for</span><span style="color:#ADBAC7"> sub sections like Configurations, Authors etc.</span></span>
+<span class="line"></span></code></pre>
+<p>pip install boto</p>
+<pre class="astro-code github-dark-dimmed" style="background-color:#22272e;color:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span></span></span>
+<span class="line"><span>The above formatting is used to create a box which can display code or command in a well formatted manner.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Usage</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Below is another example of displaying</span></span>
+<span class="line"><span>````python</span></span>
+<span class="line"><span>import csv</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>with open("sample.csv","r") as csvinput: # read input csv file</span></span>
+<span class="line"><span>    reader = csv.reader(csvinput) # create a reader</span></span>
+<span class="line"><span>    for row in reader:</span></span>
+<span class="line"><span>        print(row&#x26;#91;0])</span></span></code></pre>
+<pre class="astro-code github-dark-dimmed" style="background-color:#22272e;color:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>OUTPUT README&#x3C;/strong> &#x3C;strong>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>The output of sample README.md after committing the file in git looks like below.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;div class="wp-block-image">&#x3C;figure class="aligncenter size-large">&#x3C;img src="/uploads/2020/07/image-7.png" alt="" class="wp-image-1527"/>&#x3C;/figure>&#x3C;/div></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Markdown Syntax</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>As git README.md file is created using markdown language, learning some basic markdown syntax can be very useful to style your README.md file.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p> Learn syntax for the following most commonly used elements in the git README.md&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;ul>&#x3C;li>Text formatting &#x3C;/li>&#x3C;li>List creation&#x3C;/li>&#x3C;li>Code block creation&#x3C;/li>&#x3C;li> Table creation&#x3C;/li>&#x3C;/ul></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Text Formatting:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>Bold: To create text as bold enclose it in double stars or double underscore.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>Italic :  To create text as bold enclose it in single star or single underscore.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>**bold** OR __bold__&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>*Italic* OR _Italic_&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>bold&#x3C;/strong> OR &#x3C;strong>bold&#x3C;/strong>&#x3C;br>&#x3C;em>Italic&#x3C;/em> OR &#x3C;em>Italic&#x3C;/em>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Lists:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>Ordered lists&#x3C;/strong>:  Markdown syntax for creating numbered list is just by putting numbers in front of each row. &#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax&#x3C;/span>&#x3C;/strong>:&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;pre class="wp-block-preformatted">1. One</span></span>
+<span class="line"><span>2. Two</span></span>
+<span class="line"><span>3. Three&#x3C;/pre></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;ol>&#x3C;li>One&#x3C;/li>&#x3C;li>Two&#x3C;/li>&#x3C;li>Three&#x3C;/li>&#x3C;/ol></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>Unordered lists:&#x3C;/strong> Bulleted lists can be created using star or dashes.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax 1:&#x3C;/span>&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;pre class="wp-block-preformatted">* Star is used to create a bullet list item</span></span>
+<span class="line"><span>* Item 2&#x3C;/pre></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;ul>&#x3C;li>Star is used to create a bullet list item&#x3C;/li>&#x3C;li>Item 2&#x3C;/li>&#x3C;/ul></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax 2:&#x3C;/span>&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;pre class="wp-block-preformatted">- You can also use Dashes instead of stars</span></span>
+<span class="line"><span>- Parent Item</span></span>
+<span class="line"><span> - Item 1</span></span>
+<span class="line"><span> - Item 2&#x3C;/pre></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;ul>&#x3C;li>You can also use Dashes instead of stars&#x3C;/li>&#x3C;li>Parent Item&#x3C;/li>&#x3C;li>Item 1&#x3C;/li>&#x3C;li>Item 2&#x3C;/li>&#x3C;/ul></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Code Blocks:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>Backticks are used to create code blocks .For inline code wrap it in single backticks.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>`variable a = 20`&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;pre class="wp-block-preformatted">variable a = 20&#x3C;/pre></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>For multiline code block :&#x3C;/strong> Use spaces for indentation &#x26;amp; use 4 backticks for code blocks without indentation:&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>```java</span></span>
+<span class="line"><span>if(IndentationRequired)</span></span>
+<span class="line"><span>print(“use 4 spaces”)</span></span></code></pre>
+<p><strong><span style="text-decoration: underline;">Output</span>:</strong></p>
+<pre class="wp-block-preformatted">    <code>if(IndentationRequired) </code>
+        <code>print(“use 4 spaces”)</code></pre>
+<p></p>
+<p><strong><span style="text-decoration: underline;">Syntax</span>:</strong></p>
+<pre class="astro-code github-dark-dimmed" style="background-color:#22272e;color:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="java"><code><span class="line"></span></code></pre>
+<p>if(IndentationNotRequired)
+print(“use 4 spaces”)</p>
+<pre class="astro-code github-dark-dimmed" style="background-color:#22272e;color:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>```</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;pre class="wp-block-preformatted">&#x3C;code>if(IndentationNotRequired) &#x3C;/code></span></span>
+<span class="line"><span>&#x3C;code>print(“use 4 spaces”)&#x3C;/code>&#x3C;/pre></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Create Tables:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>Tables are created using dashes and pipes. Dashes are used to underline the headers and pipes are used to separate the columns.Check the example below.&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Syntax&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>```java</span></span>
+<span class="line"><span>Column 1|Column 2</span></span>
+<span class="line"><span>--------------|--------------</span></span>
+<span class="line"><span>Row element| Row element</span></span>
+<span class="line"><span>```</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;strong>&#x3C;span style="text-decoration: underline;">Output&#x3C;/span>:&#x3C;/strong>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;figure class="wp-block-table alignleft">&#x3C;table>&#x3C;thead>&#x3C;tr>&#x3C;th>Column 1&#x3C;/th>&#x3C;th>Column 2&#x3C;/th>&#x3C;/tr>&#x3C;/thead>&#x3C;tbody>&#x3C;tr>&#x3C;td>Row element&#x3C;/td>&#x3C;td>Row element&#x3C;/td>&#x3C;/tr>&#x3C;/tbody>&#x3C;/table>&#x3C;/figure></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>                    &#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>                     &#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Summary</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;p>In this article, we learnt what is readme and we also learnt how to create a readme file for your project.&#x3C;br>I hope you liked it !&#x3C;/p></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;hr class="wp-block-separator is-style-dots"/></span></span></code></pre>  </div> <!-- Tags --> <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800"> <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">Related Topics</span> <div class="flex flex-wrap gap-2"> <span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+#How to create a README file </span><span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+#git readme file </span><span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+#readme </span> </div> </div> <!-- Prev / Next Pagination Buttons --> <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4"> <a href="/git/git-merge-vs-rebase" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col"> <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
+&larr; Previous Tutorial
+</span> <span class="text-sm font-bold text-slate-800 dark:text-slate-100 mt-1 line-clamp-1"> Git Merge Vs Rebase </span> </a> <a href="/maven-gradle/gradle-build-tools-guide" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col text-right sm:items-end"> <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
+Next Tutorial &rarr;
+</span> <span class="text-sm font-bold text-slate-800 dark:text-slate-100 mt-1 line-clamp-1"> Gradle Build Tool - Guide </span> </a> </div> </article> </div> </div>  </main> <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 mt-20"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <div class="grid grid-cols-1 md:grid-cols-4 gap-8"> <!-- Col 1: Brand --> <div class="md:col-span-2 space-y-4"> <a href="/" class="flex items-center gap-2.5"> <div class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-base shadow-sm">
+&lt;/&gt;
+</div> <span class="font-bold text-lg text-slate-900 dark:text-white">
+Programmer<span class="text-blue-600 dark:text-blue-400">Today</span> </span> </a> <p class="text-sm text-slate-600 dark:text-slate-400 max-w-sm leading-relaxed">
+Free technical tutorials, simplified explanations, and interview preparation for Java, Spring Boot, REST APIs, Microservices, Angular, React, Docker, and Kafka.
+</p> <div class="text-xs text-slate-400 dark:text-slate-500">
+Built with Astro & GitHub Pages &bull; Open Source Education
+</div> </div> <!-- Col 2: Popular Tracks --> <div> <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Popular Tracks</h3> <ul class="space-y-2 text-sm"> <li> <a href="/java-tutorials" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Java Track </a> </li><li> <a href="/springboot" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Spring Boot </a> </li><li> <a href="/rest" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> RESTful WebServices </a> </li><li> <a href="/hibernate" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Hibernate &amp; JPA </a> </li><li> <a href="/angular" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"> Angular &amp; TypeScript </a> </li> </ul> </div> <!-- Col 3: Quick Links --> <div> <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Resources</h3> <ul class="space-y-2 text-sm"> <li> <a href="/about-us" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+About Us
+</a> </li> <li> <a href="/privacy-policy-2" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+Privacy Policy
+</a> </li> <li> <a href="/blog" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+Tech Blog
+</a> </li> </ul> </div> </div> <div class="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500"> <p>&copy; 2026 ProgrammerToday. All rights reserved.</p> <p class="text-slate-400">Made for developers with ❤️</p> </div> </div> </footer> <div id="search-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4 overflow-y-auto"> <div class="relative w-full max-w-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden animate-in fade-in duration-150"> <!-- Search Input Bar --> <div class="flex items-center px-4 py-3.5 border-b border-slate-200 dark:border-slate-800 gap-3"> <svg class="w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path> </svg> <input id="search-input" type="text" placeholder="Search 100+ tutorials (e.g. HashMap, Spring Security, RxJS, Kafka)..." class="w-full bg-transparent border-0 focus:outline-none focus:ring-0 text-slate-900 dark:text-white placeholder-slate-400 text-base" autocomplete="off"> <button id="close-search-btn" class="px-2 py-1 text-xs text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 bg-slate-100 dark:bg-slate-800 rounded-md font-mono">
+ESC
+</button> </div> <!-- Search Results List --> <div id="search-results" class="max-h-96 overflow-y-auto p-3 space-y-1 divide-y divide-slate-100 dark:divide-slate-800/40"> <div id="search-placeholder" class="py-12 text-center text-slate-400 text-sm">
+Type to search across all tutorials and pages...
+</div> </div> <!-- Modal Footer --> <div class="px-4 py-2.5 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-400"> <span>Pro tip: Press <kbd class="px-1 py-0.5 bg-white dark:bg-slate-700 rounded border border-slate-200 dark:border-slate-600 font-mono">⌘K</kbd> anywhere</span> <span>ProgrammerToday Instant Search</span> </div> </div> </div> <script type="module">let d=[],l=!1;const s=document.getElementById("search-modal"),a=document.getElementById("search-input"),r=document.getElementById("search-results"),g=document.getElementById("search-btn"),x=document.getElementById("close-search-btn");async function y(){if(!l)try{d=await(await fetch("/search.json")).json(),l=!0}catch(e){console.error("Failed to load search index:",e)}}function i(){s?.classList.remove("hidden"),y(),setTimeout(()=>a?.focus(),50)}function c(){s?.classList.add("hidden"),a&&(a.value=""),o([])}g?.addEventListener("click",i);x?.addEventListener("click",c);s?.addEventListener("click",e=>{e.target===s&&c()});window.addEventListener("keydown",e=>{(e.metaKey||e.ctrlKey)&&e.key==="k"&&(e.preventDefault(),s?.classList.contains("hidden")?i():c()),e.key==="Escape"&&!s?.classList.contains("hidden")&&c()});function o(e){if(r){if(e.length===0){const t=a?.value.trim();t?r.innerHTML=`<div class="py-8 text-center text-slate-400 text-sm">No tutorials found for "${t}"</div>`:r.innerHTML='<div class="py-12 text-center text-slate-400 text-sm">Type to search across all tutorials and pages...</div>';return}r.innerHTML=e.map(t=>`
+      <a href="/${t.category}/${t.slug}" class="block p-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-semibold text-sm text-slate-900 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400">
+            ${t.title}
+          </span>
+          <span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 border border-slate-200 dark:border-slate-700">
+            ${t.categoryName||t.category}
+          </span>
+        </div>
+        ${t.excerpt?`<p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">${t.excerpt}</p>`:""}
+      </a>
+    `).join("")}}a?.addEventListener("input",()=>{const e=a.value.toLowerCase().trim();if(!e){o([]);return}const t=d.filter(n=>{const u=n.title?.toLowerCase().includes(e),h=n.tags?.some(f=>f.toLowerCase().includes(e)),p=n.category?.toLowerCase().includes(e)||n.categoryName?.toLowerCase().includes(e);return u||h||p}).slice(0,10);o(t)});</script> <!-- Code Block Copy Script --> <script type="module">document.querySelectorAll("pre").forEach(t=>{const o=document.createElement("div");o.className="relative group",t.parentNode?.insertBefore(o,t),o.appendChild(t);const e=document.createElement("button");e.className="absolute top-3 right-3 px-2.5 py-1 text-xs rounded-lg bg-slate-800/80 text-slate-300 opacity-0 group-hover:opacity-100 transition-opacity border border-slate-700 hover:bg-slate-700",e.innerText="Copy",e.addEventListener("click",async()=>{const n=t.querySelector("code")?.innerText||t.innerText;await navigator.clipboard.writeText(n),e.innerText="Copied!",setTimeout(()=>e.innerText="Copy",2e3)}),o.appendChild(e)});</script> </body> </html>

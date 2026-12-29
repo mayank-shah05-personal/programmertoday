@@ -1,0 +1,971 @@
+{
+  "categorymenu": [
+    {
+      "id": "65",
+      "title": "",
+      "type": "category",
+      "target_id": "9",
+      "order": 1
+    },
+    {
+      "id": "66",
+      "title": "",
+      "type": "category",
+      "target_id": "21",
+      "order": 2
+    },
+    {
+      "id": "67",
+      "title": "",
+      "type": "category",
+      "target_id": "20",
+      "order": 3
+    },
+    {
+      "id": "68",
+      "title": "",
+      "type": "category",
+      "target_id": "7",
+      "order": 4
+    },
+    {
+      "id": "69",
+      "title": "",
+      "type": "category",
+      "target_id": "19",
+      "order": 5
+    },
+    {
+      "id": "70",
+      "title": "",
+      "type": "category",
+      "target_id": "23",
+      "order": 6
+    },
+    {
+      "id": "71",
+      "title": "",
+      "type": "category",
+      "target_id": "22",
+      "order": 7
+    }
+  ],
+  "topmenunav": [
+    {
+      "id": "1565",
+      "title": "Reactjs",
+      "type": "page",
+      "target_id": "1540",
+      "order": 1
+    },
+    {
+      "id": "52",
+      "title": "",
+      "type": "page",
+      "target_id": "50",
+      "order": 2
+    },
+    {
+      "id": "41",
+      "title": "Java",
+      "type": "page",
+      "target_id": "38",
+      "order": 3
+    },
+    {
+      "id": "80",
+      "title": "REST",
+      "type": "page",
+      "target_id": "77",
+      "order": 4
+    },
+    {
+      "id": "85",
+      "title": "Spring",
+      "type": "custom",
+      "target_id": "85",
+      "order": 5
+    },
+    {
+      "id": "90",
+      "title": "",
+      "type": "page",
+      "target_id": "88",
+      "order": 6
+    },
+    {
+      "id": "333",
+      "title": "Kafka",
+      "type": "page",
+      "target_id": "331",
+      "order": 7
+    },
+    {
+      "id": "336",
+      "title": "Docker",
+      "type": "page",
+      "target_id": "334",
+      "order": 8
+    },
+    {
+      "id": "342",
+      "title": "Maven-Gradle",
+      "type": "page",
+      "target_id": "340",
+      "order": 9
+    },
+    {
+      "id": "926",
+      "title": "Hibernate",
+      "type": "page",
+      "target_id": "922",
+      "order": 10
+    },
+    {
+      "id": "844",
+      "title": "Data Structures",
+      "type": "page",
+      "target_id": "842",
+      "order": 11
+    },
+    {
+      "id": "1398",
+      "title": "",
+      "type": "page",
+      "target_id": "1392",
+      "order": 12
+    }
+  ],
+  "leftmenu-angular": [
+    {
+      "id": "60",
+      "title": "Angular - Introduction",
+      "type": "page",
+      "target_id": "50",
+      "order": 1
+    },
+    {
+      "id": "59",
+      "title": "Angular - Installation Steps",
+      "type": "post",
+      "target_id": "57",
+      "order": 2
+    },
+    {
+      "id": "280",
+      "title": "Angular - File Structure",
+      "type": "post",
+      "target_id": "273",
+      "order": 3
+    },
+    {
+      "id": "317",
+      "title": "Angular - add bootstrap",
+      "type": "post",
+      "target_id": "314",
+      "order": 4
+    },
+    {
+      "id": "320",
+      "title": "Angular - Create Component",
+      "type": "post",
+      "target_id": "318",
+      "order": 5
+    },
+    {
+      "id": "323",
+      "title": "Angular - Create a Form",
+      "type": "post",
+      "target_id": "321",
+      "order": 6
+    },
+    {
+      "id": "326",
+      "title": "Angular \u2013 Routing",
+      "type": "post",
+      "target_id": "324",
+      "order": 7
+    },
+    {
+      "id": "329",
+      "title": "Angular - REST API calls",
+      "type": "post",
+      "target_id": "327",
+      "order": 8
+    },
+    {
+      "id": "778",
+      "title": "Angular - decorators",
+      "type": "post",
+      "target_id": "776",
+      "order": 9
+    },
+    {
+      "id": "835",
+      "title": "Angular - Core APIs",
+      "type": "post",
+      "target_id": "833",
+      "order": 10
+    },
+    {
+      "id": "816",
+      "title": "Angular \u2013 RxJS",
+      "type": "post",
+      "target_id": "813",
+      "order": 11
+    },
+    {
+      "id": "785",
+      "title": "Angular \u2013 RxJS Operators",
+      "type": "post",
+      "target_id": "783",
+      "order": 12
+    }
+  ],
+  "leftmenu-java": [
+    {
+      "id": "73",
+      "title": "",
+      "type": "page",
+      "target_id": "38",
+      "order": 2
+    }
+  ],
+  "leftmenu-java-collections": [
+    {
+      "id": "637",
+      "title": "Collection Framework",
+      "type": "post",
+      "target_id": "632",
+      "order": 1
+    },
+    {
+      "id": "640",
+      "title": "List \u2013 ArrayList",
+      "type": "post",
+      "target_id": "638",
+      "order": 2
+    },
+    {
+      "id": "647",
+      "title": "List \u2013 ArrayList Internals",
+      "type": "post",
+      "target_id": "645",
+      "order": 3
+    },
+    {
+      "id": "650",
+      "title": "Map \u2013 HashMap",
+      "type": "post",
+      "target_id": "648",
+      "order": 4
+    },
+    {
+      "id": "653",
+      "title": "Map \u2013 HashMap Internal",
+      "type": "post",
+      "target_id": "651",
+      "order": 5
+    },
+    {
+      "id": "656",
+      "title": "List - Linkedlist",
+      "type": "post",
+      "target_id": "654",
+      "order": 6
+    },
+    {
+      "id": "660",
+      "title": "List - Linkedlist Internals",
+      "type": "post",
+      "target_id": "657",
+      "order": 7
+    },
+    {
+      "id": "663",
+      "title": "Set - HashSet",
+      "type": "post",
+      "target_id": "661",
+      "order": 8
+    },
+    {
+      "id": "670",
+      "title": "ConcurrentHashMap",
+      "type": "post",
+      "target_id": "668",
+      "order": 9
+    },
+    {
+      "id": "673",
+      "title": "Collections Class",
+      "type": "post",
+      "target_id": "671",
+      "order": 10
+    },
+    {
+      "id": "676",
+      "title": "Stack",
+      "type": "post",
+      "target_id": "674",
+      "order": 11
+    },
+    {
+      "id": "679",
+      "title": "Queues",
+      "type": "post",
+      "target_id": "677",
+      "order": 12
+    },
+    {
+      "id": "682",
+      "title": "Priority Queues",
+      "type": "post",
+      "target_id": "680",
+      "order": 13
+    },
+    {
+      "id": "700",
+      "title": "Java - Multithreading",
+      "type": "post",
+      "target_id": "696",
+      "order": 14
+    },
+    {
+      "id": "701",
+      "title": "Collection Sorting Interfaces",
+      "type": "post",
+      "target_id": "694",
+      "order": 15
+    }
+  ],
+  "leftmenu-spring": [
+    {
+      "id": "86",
+      "title": "Spring - Core Concepts",
+      "type": "page",
+      "target_id": "81",
+      "order": 1
+    },
+    {
+      "id": "609",
+      "title": "Spring - DI",
+      "type": "post",
+      "target_id": "606",
+      "order": 2
+    },
+    {
+      "id": "612",
+      "title": "Spring - AOP",
+      "type": "post",
+      "target_id": "610",
+      "order": 3
+    },
+    {
+      "id": "615",
+      "title": "Spring \u2013 Transaction Management",
+      "type": "post",
+      "target_id": "613",
+      "order": 4
+    }
+  ],
+  "leftmenu-springboot": [
+    {
+      "id": "91",
+      "title": "SB - Overview",
+      "type": "page",
+      "target_id": "88",
+      "order": 1
+    },
+    {
+      "id": "618",
+      "title": "SB - Annotations",
+      "type": "post",
+      "target_id": "616",
+      "order": 2
+    },
+    {
+      "id": "621",
+      "title": "SB - REST APIs",
+      "type": "post",
+      "target_id": "619",
+      "order": 3
+    },
+    {
+      "id": "1161",
+      "title": "SB - ResponseEntity",
+      "type": "post",
+      "target_id": "1159",
+      "order": 4
+    },
+    {
+      "id": "1164",
+      "title": "SB - Exception Handling",
+      "type": "post",
+      "target_id": "1162",
+      "order": 5
+    },
+    {
+      "id": "624",
+      "title": "SB - actuator",
+      "type": "post",
+      "target_id": "622",
+      "order": 6
+    },
+    {
+      "id": "627",
+      "title": "SB - microservices",
+      "type": "post",
+      "target_id": "625",
+      "order": 7
+    },
+    {
+      "id": "631",
+      "title": "@ControllerVs@RestController",
+      "type": "post",
+      "target_id": "629",
+      "order": 8
+    },
+    {
+      "id": "893",
+      "title": "SB - H2 database",
+      "type": "post",
+      "target_id": "888",
+      "order": 9
+    },
+    {
+      "id": "859",
+      "title": "SB - Data JPA",
+      "type": "post",
+      "target_id": "855",
+      "order": 10
+    },
+    {
+      "id": "883",
+      "title": "SB - ElasticSearch",
+      "type": "post",
+      "target_id": "875",
+      "order": 11
+    },
+    {
+      "id": "1360",
+      "title": "SB - Spring Security example",
+      "type": "post",
+      "target_id": "1321",
+      "order": 12
+    }
+  ],
+  "leftmenu-rest": [
+    {
+      "id": "92",
+      "title": "REST \u2013 Fundamentals",
+      "type": "page",
+      "target_id": "77",
+      "order": 1
+    },
+    {
+      "id": "1196",
+      "title": "REST - Naming Guidelines",
+      "type": "post",
+      "target_id": "1183",
+      "order": 2
+    },
+    {
+      "id": "1199",
+      "title": "REST - Statelessness",
+      "type": "post",
+      "target_id": "1197",
+      "order": 3
+    },
+    {
+      "id": "589",
+      "title": "REST - Idempotentcy",
+      "type": "post",
+      "target_id": "587",
+      "order": 4
+    },
+    {
+      "id": "593",
+      "title": "REST - Status Codes",
+      "type": "post",
+      "target_id": "591",
+      "order": 5
+    },
+    {
+      "id": "597",
+      "title": "REST - Jersey hello World",
+      "type": "post",
+      "target_id": "594",
+      "order": 6
+    },
+    {
+      "id": "601",
+      "title": "REST - Jackson Example",
+      "type": "post",
+      "target_id": "598",
+      "order": 7
+    },
+    {
+      "id": "1176",
+      "title": "REST - Browser support for PUT and DELETE requests ?",
+      "type": "post",
+      "target_id": "1174",
+      "order": 8
+    }
+  ],
+  "leftmenu-kafka": [
+    {
+      "id": "464",
+      "title": "Kafka \u2013 Introduction",
+      "type": "page",
+      "target_id": "331",
+      "order": 1
+    },
+    {
+      "id": "491",
+      "title": "Kafka - Architecture",
+      "type": "post",
+      "target_id": "489",
+      "order": 2
+    },
+    {
+      "id": "494",
+      "title": "Kafka - Installation CLI",
+      "type": "post",
+      "target_id": "492",
+      "order": 3
+    },
+    {
+      "id": "500",
+      "title": "Consumer Producer Java Code Example",
+      "type": "post",
+      "target_id": "498",
+      "order": 4
+    },
+    {
+      "id": "1255",
+      "title": "Kafka - Configuration",
+      "type": "post",
+      "target_id": "1247",
+      "order": 5
+    }
+  ],
+  "leftmenu-docker": [
+    {
+      "id": "465",
+      "title": "Docker - Overview",
+      "type": "page",
+      "target_id": "334",
+      "order": 1
+    },
+    {
+      "id": "507",
+      "title": "Docker - Architecture",
+      "type": "post",
+      "target_id": "505",
+      "order": 2
+    },
+    {
+      "id": "510",
+      "title": "Docker - Installation",
+      "type": "post",
+      "target_id": "508",
+      "order": 3
+    },
+    {
+      "id": "513",
+      "title": "Docker - Java example",
+      "type": "post",
+      "target_id": "511",
+      "order": 4
+    },
+    {
+      "id": "516",
+      "title": "Docker \u2013 docker Commands",
+      "type": "post",
+      "target_id": "514",
+      "order": 5
+    }
+  ],
+  "leftmenu-git": [
+    {
+      "id": "466",
+      "title": "Git - Overview + new Repo",
+      "type": "page",
+      "target_id": "337",
+      "order": 1
+    },
+    {
+      "id": "520",
+      "title": "Git - Merge Vs Rebase",
+      "type": "post",
+      "target_id": "518",
+      "order": 2
+    },
+    {
+      "id": "1521",
+      "title": "Git - How to create a README file",
+      "type": "post",
+      "target_id": "1445",
+      "order": 3
+    }
+  ],
+  "leftmenu-mavengradle": [
+    {
+      "id": "467",
+      "title": "Maven Gradle - Overview",
+      "type": "page",
+      "target_id": "340",
+      "order": 1
+    },
+    {
+      "id": "524",
+      "title": "Maven Build Tool \u2013 Guide",
+      "type": "post",
+      "target_id": "521",
+      "order": 2
+    },
+    {
+      "id": "529",
+      "title": "Gradle Build Tool \u2013 Guide",
+      "type": "post",
+      "target_id": "525",
+      "order": 3
+    }
+  ],
+  "leftmenu-java-exceptions": [
+    {
+      "id": "685",
+      "title": "Exception Handling",
+      "type": "post",
+      "target_id": "683",
+      "order": 1
+    },
+    {
+      "id": "690",
+      "title": "Custom Exceptions",
+      "type": "post",
+      "target_id": "688",
+      "order": 2
+    },
+    {
+      "id": "706",
+      "title": "Throw keyword",
+      "type": "post",
+      "target_id": "703",
+      "order": 3
+    },
+    {
+      "id": "709",
+      "title": "Throws keyword",
+      "type": "post",
+      "target_id": "707",
+      "order": 4
+    },
+    {
+      "id": "712",
+      "title": "Throw vs Throws",
+      "type": "post",
+      "target_id": "710",
+      "order": 5
+    },
+    {
+      "id": "715",
+      "title": "",
+      "type": "post",
+      "target_id": "713",
+      "order": 6
+    }
+  ],
+  "leftmenu-java-java8": [
+    {
+      "id": "737",
+      "title": "",
+      "type": "post",
+      "target_id": "720",
+      "order": 1
+    },
+    {
+      "id": "736",
+      "title": "Java 8 \u2013 Functional Programming",
+      "type": "post",
+      "target_id": "722",
+      "order": 2
+    },
+    {
+      "id": "735",
+      "title": "Java 8 \u2013 Lambdas",
+      "type": "post",
+      "target_id": "724",
+      "order": 3
+    },
+    {
+      "id": "734",
+      "title": "Java 8 \u2013 Stream Api",
+      "type": "post",
+      "target_id": "726",
+      "order": 4
+    },
+    {
+      "id": "733",
+      "title": "Java 8 \u2013 Optional",
+      "type": "post",
+      "target_id": "728",
+      "order": 5
+    },
+    {
+      "id": "732",
+      "title": "Java 8 \u2013 Date Api",
+      "type": "post",
+      "target_id": "730",
+      "order": 6
+    }
+  ],
+  "leftmenu-java-core": [
+    {
+      "id": "743",
+      "title": "Oops Concept",
+      "type": "post",
+      "target_id": "740",
+      "order": 1
+    },
+    {
+      "id": "749",
+      "title": "Static - keyword",
+      "type": "post",
+      "target_id": "746",
+      "order": 2
+    },
+    {
+      "id": "753",
+      "title": "Final - Keyword",
+      "type": "post",
+      "target_id": "751",
+      "order": 3
+    },
+    {
+      "id": "767",
+      "title": "Immutable Concept",
+      "type": "post",
+      "target_id": "755",
+      "order": 4
+    },
+    {
+      "id": "768",
+      "title": "",
+      "type": "post",
+      "target_id": "757",
+      "order": 5
+    },
+    {
+      "id": "769",
+      "title": "Singleton Design Pattern",
+      "type": "post",
+      "target_id": "759",
+      "order": 6
+    },
+    {
+      "id": "770",
+      "title": "",
+      "type": "post",
+      "target_id": "761",
+      "order": 7
+    },
+    {
+      "id": "771",
+      "title": "Garbage collection",
+      "type": "post",
+      "target_id": "763",
+      "order": 8
+    },
+    {
+      "id": "772",
+      "title": "Inheritance Vs Abstraction",
+      "type": "post",
+      "target_id": "765",
+      "order": 9
+    },
+    {
+      "id": "957",
+      "title": "Convert String to Date",
+      "type": "post",
+      "target_id": "953",
+      "order": 10
+    },
+    {
+      "id": "1235",
+      "title": "Fail-fast Vs Fail-safe iterators",
+      "type": "post",
+      "target_id": "1212",
+      "order": 11
+    }
+  ],
+  "leftmenu-data-structures": [
+    {
+      "id": "870",
+      "title": "",
+      "type": "page",
+      "target_id": "842",
+      "order": 1
+    },
+    {
+      "id": "911",
+      "title": "DS - Bubble Sort",
+      "type": "post",
+      "target_id": "909",
+      "order": 2
+    },
+    {
+      "id": "916",
+      "title": "DS - Merge Sort",
+      "type": "post",
+      "target_id": "914",
+      "order": 3
+    }
+  ],
+  "leftmenu-hibernate": [
+    {
+      "id": "924",
+      "title": "HB - Introduction",
+      "type": "page",
+      "target_id": "922",
+      "order": 1
+    },
+    {
+      "id": "949",
+      "title": "HB - Create Entity",
+      "type": "post",
+      "target_id": "946",
+      "order": 2
+    },
+    {
+      "id": "1140",
+      "title": "HB - Entity LifeCycle",
+      "type": "post",
+      "target_id": "1137",
+      "order": 3
+    },
+    {
+      "id": "1023",
+      "title": "HB - Entity Mappings",
+      "type": "post",
+      "target_id": "1021",
+      "order": 4
+    },
+    {
+      "id": "1036",
+      "title": "HB - Spring + Hibernate",
+      "type": "post",
+      "target_id": "1027",
+      "order": 5
+    },
+    {
+      "id": "1035",
+      "title": "HB - Cascading",
+      "type": "post",
+      "target_id": "1029",
+      "order": 6
+    },
+    {
+      "id": "1034",
+      "title": "HB - Cache Levels",
+      "type": "post",
+      "target_id": "1031",
+      "order": 7
+    },
+    {
+      "id": "1049",
+      "title": "HB - Query Language",
+      "type": "post",
+      "target_id": "1038",
+      "order": 8
+    },
+    {
+      "id": "1048",
+      "title": "HB - Criteria Query",
+      "type": "post",
+      "target_id": "1040",
+      "order": 9
+    },
+    {
+      "id": "1047",
+      "title": "HB - Named Query",
+      "type": "post",
+      "target_id": "1042",
+      "order": 10
+    },
+    {
+      "id": "1133",
+      "title": "HB - Native Query",
+      "type": "post",
+      "target_id": "1131",
+      "order": 11
+    },
+    {
+      "id": "1046",
+      "title": "HB - Interceptors",
+      "type": "post",
+      "target_id": "1044",
+      "order": 12
+    }
+  ],
+  "leftmenu-knockoutjs": [
+    {
+      "id": "1652",
+      "title": "",
+      "type": "page",
+      "target_id": "1649",
+      "order": 1
+    }
+  ],
+  "leftmenu-reactjs": [
+    {
+      "id": "1566",
+      "title": "Reactjs - What is reactjs?",
+      "type": "page",
+      "target_id": "1540",
+      "order": 1
+    },
+    {
+      "id": "1573",
+      "title": "Reactjs - State and Props",
+      "type": "post",
+      "target_id": "1567",
+      "order": 2
+    },
+    {
+      "id": "1581",
+      "title": "Reactjs - REST API call example",
+      "type": "post",
+      "target_id": "1575",
+      "order": 3
+    },
+    {
+      "id": "1585",
+      "title": "Reactjs - Virtual DOM",
+      "type": "post",
+      "target_id": "1583",
+      "order": 4
+    },
+    {
+      "id": "1589",
+      "title": "Reactjs - Lifecycle methods",
+      "type": "post",
+      "target_id": "1586",
+      "order": 5
+    },
+    {
+      "id": "1592",
+      "title": "Reactjs - JSX",
+      "type": "post",
+      "target_id": "1590",
+      "order": 6
+    },
+    {
+      "id": "1615",
+      "title": "Reactjs - React Router",
+      "type": "post",
+      "target_id": "1607",
+      "order": 7
+    }
+  ]
+}

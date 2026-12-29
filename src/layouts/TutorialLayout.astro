@@ -1,0 +1,132 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Sidebar from '../components/Sidebar.astro';
+import TableOfContents from '../components/TableOfContents.astro';
+
+interface Props {
+  title: string;
+  category: string;
+  categoryName?: string;
+  date?: string;
+  tags?: string[];
+  currentSlug: string;
+  sidebarItems: {
+    title: string;
+    slug: string;
+    category: string;
+  }[];
+  trackTitle?: string;
+  headings?: any[];
+}
+
+const {
+  title,
+  category,
+  categoryName,
+  date,
+  tags = [],
+  currentSlug,
+  sidebarItems,
+  trackTitle,
+  headings = [],
+} = Astro.props;
+
+// Compute previous & next tutorial
+const currentIndex = sidebarItems.findIndex(i => i.slug === currentSlug);
+const prevItem = currentIndex > 0 ? sidebarItems[currentIndex - 1] : null;
+const nextItem = currentIndex >= 0 && currentIndex < sidebarItems.length - 1 ? sidebarItems[currentIndex + 1] : null;
+---
+
+<BaseLayout title={`${title} | ProgrammerToday`} description={`Tutorial on ${title} covering concepts, architecture, and code examples.`}>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row gap-8">
+      <!-- Sidebar -->
+      <Sidebar
+        currentCategory={category}
+        currentSlug={currentSlug}
+        items={sidebarItems}
+        trackTitle={trackTitle || categoryName}
+      />
+
+      <!-- Main Article Reader -->
+      <article class="flex-1 py-8 max-w-4xl min-w-0">
+        <!-- Breadcrumb -->
+        <nav class="flex items-center gap-2 text-xs font-medium text-slate-500 mb-4">
+          <a href="/" class="hover:text-blue-600">Home</a>
+          <span>/</span>
+          <a href={`/${category}`} class="hover:text-blue-600">{categoryName || category}</a>
+          <span>/</span>
+          <span class="text-slate-800 dark:text-slate-200 truncate">{title}</span>
+        </nav>
+
+        <!-- Header -->
+        <div class="mb-8 pb-6 border-b border-slate-200 dark:border-slate-800">
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 mb-3">
+            <span>{categoryName || category}</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
+            {title}
+          </h1>
+          {date && (
+            <p class="text-xs text-slate-400 mt-2">
+              Published on {new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+            </p>
+          )}
+        </div>
+
+        <!-- Table of Contents -->
+        {headings.length > 0 && <TableOfContents headings={headings} />}
+
+        <!-- Article Body -->
+        <div class="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">
+          <slot />
+        </div>
+
+        <!-- Tags -->
+        {tags.length > 0 && (
+          <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">Related Topics</span>
+            <div class="flex flex-wrap gap-2">
+              {tags.map(tag => (
+                <span class="px-2.5 py-1 text-xs rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <!-- Prev / Next Pagination Buttons -->
+        <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {prevItem ? (
+            <a
+              href={`/${prevItem.category}/${prevItem.slug}`}
+              class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col"
+            >
+              <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
+                &larr; Previous Tutorial
+              </span>
+              <span class="text-sm font-bold text-slate-800 dark:text-slate-100 mt-1 line-clamp-1">
+                {prevItem.title}
+              </span>
+            </a>
+          ) : <div />}
+
+          {nextItem ? (
+            <a
+              href={`/${nextItem.category}/${nextItem.slug}`}
+              class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 transition-colors group flex flex-col text-right sm:items-end"
+            >
+              <span class="text-xs text-slate-400 font-medium flex items-center gap-1 group-hover:text-blue-500">
+                Next Tutorial &rarr;
+              </span>
+              <span class="text-sm font-bold text-slate-800 dark:text-slate-100 mt-1 line-clamp-1">
+                {nextItem.title}
+              </span>
+            </a>
+          ) : <div />}
+        </div>
+      </article>
+    </div>
+  </div>
+</BaseLayout>

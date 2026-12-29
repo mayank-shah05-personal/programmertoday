@@ -1,0 +1,135 @@
+<div 
+  id="search-modal" 
+  class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4 overflow-y-auto"
+>
+  <div class="relative w-full max-w-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden animate-in fade-in duration-150">
+    <!-- Search Input Bar -->
+    <div class="flex items-center px-4 py-3.5 border-b border-slate-200 dark:border-slate-800 gap-3">
+      <svg class="w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+      </svg>
+      <input
+        id="search-input"
+        type="text"
+        placeholder="Search 100+ tutorials (e.g. HashMap, Spring Security, RxJS, Kafka)..."
+        class="w-full bg-transparent border-0 focus:outline-none focus:ring-0 text-slate-900 dark:text-white placeholder-slate-400 text-base"
+        autocomplete="off"
+      />
+      <button 
+        id="close-search-btn"
+        class="px-2 py-1 text-xs text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 bg-slate-100 dark:bg-slate-800 rounded-md font-mono"
+      >
+        ESC
+      </button>
+    </div>
+
+    <!-- Search Results List -->
+    <div id="search-results" class="max-h-96 overflow-y-auto p-3 space-y-1 divide-y divide-slate-100 dark:divide-slate-800/40">
+      <div id="search-placeholder" class="py-12 text-center text-slate-400 text-sm">
+        Type to search across all tutorials and pages...
+      </div>
+    </div>
+
+    <!-- Modal Footer -->
+    <div class="px-4 py-2.5 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-400">
+      <span>Pro tip: Press <kbd class="px-1 py-0.5 bg-white dark:bg-slate-700 rounded border border-slate-200 dark:border-slate-600 font-mono">⌘K</kbd> anywhere</span>
+      <span>ProgrammerToday Instant Search</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  let searchData: any[] = [];
+  let isDataLoaded = false;
+
+  const modal = document.getElementById('search-modal');
+  const searchInput = document.getElementById('search-input') as HTMLInputElement;
+  const searchResults = document.getElementById('search-results');
+  const searchBtn = document.getElementById('search-btn');
+  const closeBtn = document.getElementById('close-search-btn');
+
+  async function loadSearchData() {
+    if (isDataLoaded) return;
+    try {
+      const res = await fetch('/search.json');
+      searchData = await res.json();
+      isDataLoaded = true;
+    } catch (e) {
+      console.error('Failed to load search index:', e);
+    }
+  }
+
+  function openSearch() {
+    modal?.classList.remove('hidden');
+    loadSearchData();
+    setTimeout(() => searchInput?.focus(), 50);
+  }
+
+  function closeSearch() {
+    modal?.classList.add('hidden');
+    if (searchInput) searchInput.value = '';
+    renderResults([]);
+  }
+
+  searchBtn?.addEventListener('click', openSearch);
+  closeBtn?.addEventListener('click', closeSearch);
+
+  modal?.addEventListener('click', (e) => {
+    if (e.target === modal) closeSearch();
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+      e.preventDefault();
+      modal?.classList.contains('hidden') ? openSearch() : closeSearch();
+    }
+    if (e.key === 'Escape' && !modal?.classList.contains('hidden')) {
+      closeSearch();
+    }
+  });
+
+  function renderResults(results: any[]) {
+    if (!searchResults) return;
+    
+    if (results.length === 0) {
+      const query = searchInput?.value.trim();
+      if (query) {
+        searchResults.innerHTML = `<div class="py-8 text-center text-slate-400 text-sm">No tutorials found for "${query}"</div>`;
+      } else {
+        searchResults.innerHTML = `<div class="py-12 text-center text-slate-400 text-sm">Type to search across all tutorials and pages...</div>`;
+      }
+      return;
+    }
+
+    searchResults.innerHTML = results.map(item => `
+      <a href="/${item.category}/${item.slug}" class="block p-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-semibold text-sm text-slate-900 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400">
+            ${item.title}
+          </span>
+          <span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 border border-slate-200 dark:border-slate-700">
+            ${item.categoryName || item.category}
+          </span>
+        </div>
+        ${item.excerpt ? `<p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">${item.excerpt}</p>` : ''}
+      </a>
+    `).join('');
+  }
+
+  searchInput?.addEventListener('input', () => {
+    const q = searchInput.value.toLowerCase().trim();
+    if (!q) {
+      renderResults([]);
+      return;
+    }
+
+    const filtered = searchData.filter(item => {
+      const matchTitle = item.title?.toLowerCase().includes(q);
+      const matchTags = item.tags?.some((t: string) => t.toLowerCase().includes(q));
+      const matchCat = item.category?.toLowerCase().includes(q) || item.categoryName?.toLowerCase().includes(q);
+      return matchTitle || matchTags || matchCat;
+    }).slice(0, 10);
+
+    renderResults(filtered);
+  });
+</script>

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "9",
+    "title": "About Us",
+    "slug": "about-us",
+    "date": "2019-11-04 02:54:48",
+    "excerpt": ""
+  },
+  {
+    "id": "81",
+    "title": "Spring Tutorial - IOC, Autowiring, Bean Scopes",
+    "slug": "spring-tutorial",
+    "date": "2019-11-08 04:03:14",
+    "excerpt": ""
+  },
+  {
+    "id": "38",
+    "title": "Java Tutorials",
+    "slug": "java-tutorials",
+    "date": "2019-03-18 18:14:00",
+    "excerpt": ""
+  },
+  {
+    "id": "50",
+    "title": "Angular",
+    "slug": "angular-typescript-introduction",
+    "date": "2019-11-07 03:55:25",
+    "excerpt": ""
+  },
+  {
+    "id": "77",
+    "title": "RESTful WebServices - Fundamentals",
+    "slug": "rest",
+    "date": "2019-11-08 04:01:08",
+    "excerpt": ""
+  },
+  {
+    "id": "88",
+    "title": "Spring Boot",
+    "slug": "spring-boot",
+    "date": "2019-11-08 18:28:12",
+    "excerpt": ""
+  },
+  {
+    "id": "95",
+    "title": "Home",
+    "slug": "home",
+    "date": "2019-11-08 19:34:51",
+    "excerpt": ""
+  },
+  {
+    "id": "331",
+    "title": "Apache Kafka - Introduction",
+    "slug": "learn-kafka",
+    "date": "2019-11-26 09:54:05",
+    "excerpt": ""
+  },
+  {
+    "id": "334",
+    "title": "Docker Overview",
+    "slug": "docker",
+    "date": "2019-11-26 09:56:47",
+    "excerpt": ""
+  },
+  {
+    "id": "337",
+    "title": "Git Overview and commands to setup new Repository",
+    "slug": "git-commands-setup-new-repo",
+    "date": "2020-08-09 09:57:00",
+    "excerpt": ""
+  },
+  {
+    "id": "340",
+    "title": "Maven Gradle Build Tools Overview",
+    "slug": "maven-vs-gradle-build-tools",
+    "date": "2019-11-26 09:59:34",
+    "excerpt": ""
+  },
+  {
+    "id": "642",
+    "title": "Privacy Policy",
+    "slug": "privacy-policy-2",
+    "date": "2019-12-12 03:42:25",
+    "excerpt": ""
+  },
+  {
+    "id": "842",
+    "title": "What is Data Structures ?",
+    "slug": "what-is-data-structures",
+    "date": "2020-05-17 23:15:00",
+    "excerpt": ""
+  },
+  {
+    "id": "922",
+    "title": "Hibernate Simplified",
+    "slug": "hibernate-simplified",
+    "date": "2020-02-03 02:58:53",
+    "excerpt": ""
+  },
+  {
+    "id": "1392",
+    "title": "Blog",
+    "slug": "blog",
+    "date": "2020-05-12 12:38:59",
+    "excerpt": ""
+  },
+  {
+    "id": "1540",
+    "title": "What is Reactjs ?",
+    "slug": "what-is-reactjs",
+    "date": "2020-12-27 16:35:35",
+    "excerpt": ""
+  },
+  {
+    "id": "1649",
+    "title": "Knockout js",
+    "slug": "what-is-knockout-js",
+    "date": "2021-04-24 21:13:50",
+    "excerpt": ""
+  }
+]

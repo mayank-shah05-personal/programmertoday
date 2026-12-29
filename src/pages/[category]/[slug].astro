@@ -1,0 +1,53 @@
+---
+import TutorialLayout from '../../layouts/TutorialLayout.astro';
+import { TRACKS } from '../../utils/navigation';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const allTutorials = await getCollection('tutorials');
+
+  return allTutorials.map(tutorial => {
+    // Find matching track for sidebar
+    const cat = tutorial.data.category;
+    const track = TRACKS.find(t => t.categorySlugs.includes(cat));
+    
+    // Siblings in same category or track
+    const sidebarTutorials = track
+      ? allTutorials.filter(t => track.categorySlugs.includes(t.data.category))
+      : allTutorials.filter(t => t.data.category === cat);
+
+    return {
+      params: {
+        category: tutorial.data.category,
+        slug: tutorial.data.slug,
+      },
+      props: {
+        tutorial,
+        sidebarItems: sidebarTutorials.map(t => ({
+          title: t.data.title,
+          slug: t.data.slug,
+          category: t.data.category,
+        })),
+        trackTitle: track?.title || tutorial.data.categoryName || cat,
+      },
+    };
+  });
+}
+
+const { tutorial, sidebarItems, trackTitle } = Astro.props;
+const { Content, headings } = await render(tutorial);
+---
+
+<TutorialLayout
+  title={tutorial.data.title}
+  category={tutorial.data.category}
+  categoryName={tutorial.data.categoryName}
+  date={tutorial.data.date}
+  tags={tutorial.data.tags}
+  currentSlug={tutorial.data.slug}
+  sidebarItems={sidebarItems}
+  trackTitle={trackTitle}
+  headings={headings}
+>
+  <Content />
+</TutorialLayout>
